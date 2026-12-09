@@ -66,7 +66,8 @@ DEPLOY_HOST = os.environ.get("ISP_DEPLOY_HOST", "deploy@157.245.118.128")
 DEPLOY_DST = os.environ.get("ISP_DEPLOY_DST", "/var/www/inspacepower.com/html/")
 KIOSK_STAGE = os.environ.get("ISP_KIOSK_STAGE", "")
 KIOSK_WEBROOT = os.environ.get("ISP_KIOSK_WEBROOT", "")
-DEPLOY_KEY = str(Path.home() / ".ssh" / "id_ed25519")
+DEPLOY_KEY = os.environ.get(
+    "ISP_DEPLOY_KEY", str(Path.home() / ".ssh" / "id_ed25519"))
 VERIFY_URL = "https://inspacepower.com/data/site.json"
 KIOSK_DEPLOY = str(Path.home() / "bin" / "deploy-kiosk.sh")
 
