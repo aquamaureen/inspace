@@ -54,10 +54,16 @@ EVENTS_FILE = ROOT / "ledger" / "events.json"
 RULES_FILE = ROOT / "sim" / "spawn-rules.yaml"
 OUTPUT_DIR = ROOT / "output"
 
-MODEL = "opencode/qwen3.6-plus"
+MODEL = os.environ.get("ISP_MODEL", "opencode/qwen3.6-plus")
+# LLM backend for generation. "opencode" (default) uses OPENCODE_BIN;
+# "codex" uses the codex CLI (ChatGPT auth), which is what currently has
+# valid credentials on this box (the opencode zen key expired 2026-10).
+LLM_PROVIDER = os.environ.get("ISP_LLM_PROVIDER", "opencode")
 # cron runs with a minimal PATH; resolve the opencode binary up front.
 OPENCODE_BIN = (os.environ.get("OPENCODE_BIN") or shutil.which("opencode")
                 or str(Path.home() / ".npm-global" / "bin" / "opencode"))
+CODEX_BIN = (os.environ.get("CODEX_BIN") or shutil.which("codex")
+             or str(Path.home() / ".local" / "bin" / "codex"))
 # Deploy targets. Defaults post from this box (msi-wsl-teamops) over ssh.
 # On the web droplet itself, set ISP_LOCAL_DEPLOY=1 and the kiosk vars to
 # publish straight into the local webroots instead.
@@ -212,13 +218,23 @@ def canon_block(ledger: dict, cycle: str) -> str:
     return "\n".join(lines)
 
 
-def llm(prompt: str, timeout: int = 300) -> str:
-    proc = subprocess.run(
-        [OPENCODE_BIN, "run", "-m", MODEL, prompt],
-        capture_output=True, text=True, timeout=timeout, cwd="/tmp",
-    )
-    if proc.returncode != 0:
-        raise RuntimeError(f"opencode exited {proc.returncode}: {proc.stderr[-400:]}")
+def llm(prompt: str, timeout: int = 420) -> str:
+    if LLM_PROVIDER == "codex":
+        proc = subprocess.run(
+            [CODEX_BIN, "exec", "--skip-git-repo-check", prompt],
+            capture_output=True, text=True, timeout=timeout, cwd="/tmp",
+        )
+        err = proc.stderr[-400:]
+        if proc.returncode != 0 and not proc.stdout.strip():
+            raise RuntimeError(f"codex exited {proc.returncode}: {err}")
+    else:
+        proc = subprocess.run(
+            [OPENCODE_BIN, "run", "-m", MODEL, prompt],
+            capture_output=True, text=True, timeout=timeout, cwd="/tmp",
+        )
+        if proc.returncode != 0:
+            raise RuntimeError(
+                f"opencode exited {proc.returncode}: {proc.stderr[-400:]}")
     text = ANSI_RE.sub("", proc.stdout)
     lines = [l for l in text.splitlines() if not l.lstrip().startswith(">")]
     return "\n".join(lines).strip()
