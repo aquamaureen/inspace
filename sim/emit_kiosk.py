@@ -45,8 +45,12 @@ ROOT = Path(__file__).resolve().parent.parent
 LEDGER_FILE = ROOT / "ledger" / "ledger.json"
 EVENTS_FILE = ROOT / "ledger" / "events.json"
 PERSONAS_DIR = ROOT / "personas"
-DEFAULT_OUT = Path(
+_DROPBOX_OUT = Path(
     "/mnt/c/Users/mag/Dropbox/BWG/christian/projects/inspacepower-kiosk/data")
+# The Dropbox mount only exists on the original WSL host; elsewhere emit to a
+# local staging dir (outside output/ so build.py never ships it).
+DEFAULT_OUT = (_DROPBOX_OUT if _DROPBOX_OUT.is_dir()
+               else ROOT / "kiosk-data")
 
 HEARTBEAT_CAP = 12
 

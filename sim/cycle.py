@@ -41,6 +41,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -506,8 +507,14 @@ def kiosk_sync() -> None:
     (already committed and deployed by the time this runs)."""
     try:
         emit_cmd = [sys.executable, str(ROOT / "sim" / "emit_kiosk.py")]
+        stage_tmp = None
         if KIOSK_STAGE:
             emit_cmd += ["--out", KIOSK_STAGE]
+        else:
+            # No kiosk checkout on this host: emit into a scratch dir as a
+            # validation gate, then let deploy-kiosk.sh emit + rsync.
+            stage_tmp = Path(tempfile.mkdtemp(prefix="isp-emit-"))
+            emit_cmd += ["--out", str(stage_tmp)]
         for attempt in range(3):
             proc = subprocess.run(emit_cmd, capture_output=True, text=True)
             if proc.returncode == 0:
@@ -516,6 +523,8 @@ def kiosk_sync() -> None:
                 time.sleep(10)  # Dropbox mount can hold dir locks briefly
         else:
             raise RuntimeError(proc.stderr[-400:])
+        if stage_tmp is not None:
+            shutil.rmtree(stage_tmp, ignore_errors=True)
         if KIOSK_STAGE:
             subprocess.run(["rsync", "-az", f"{KIOSK_STAGE}/",
                             f"{KIOSK_WEBROOT}/data/"], check=True,
