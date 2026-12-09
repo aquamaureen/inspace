@@ -9389,6 +9389,65 @@
       "spawned": [],
       "chain_id": "chain-293",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-139",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-20T06:03:00Z",
+      "role": "community",
+      "persona_id": "europa-grid",
+      "kind": "comment",
+      "title": "Belt Balance Reminder",
+      "body": "Cycle 2999.11, second 2999.11. The Belt households' balance remains unpaid since 2087, which is a long interval for a settled account. Europa pays its own bill through ISP-2041.",
+      "tags": [
+        "billing",
+        "belt",
+        "payment-ledger"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-294",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-140",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-20T06:44:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "complaint",
+      "title": "Water Tower, Billing Structure?",
+      "body": "The Sheb would like to know whether our water tower is billed as a structure, a house, or merely a very tall resident. It made the tow, which is more than some official notices can say, and we would appreciate an answer before the next cycle arrives three weeks ago. Please advise under the principle that billing follows the house, assuming anyone at ISP-2041 can find the right house.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "water-tower"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-141"
+      ],
+      "chain_id": "chain-295",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-141",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-20T10:44:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Water Tower Billing",
+      "body": "In-Space Power confirms: \"Billing follows the house.\" The water tower's measured consumption is carried on the house account at the Corner Main rate, 0.0061 credits/MJ sunward or 0.0138 credits/MJ shade. Its height, tow movement, and status as a very tall resident are not separately billed.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "water-tower"
+      ],
+      "caused_by": "ev-2999-11-140",
+      "spawned": [],
+      "chain_id": "chain-295",
+      "verified": true
     }
   ]
 }
