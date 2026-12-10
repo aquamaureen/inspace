@@ -2,7 +2,7 @@
   "meta": {
     "project": "inspacepower.com",
     "cycle": "2999.11",
-    "updated": "2999-11-20T18:25:00Z"
+    "updated": "2999-11-20T18:59:00Z"
   },
   "personas": [
     {
@@ -9843,6 +9843,26 @@
       "caused_by": null,
       "spawned": [],
       "chain_id": "chain-298",
+      "verified": true,
+      "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-147",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-20T18:59:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "memo",
+      "title": "Belt Balance: Internal Settlement Position",
+      "body": "In-Space Power confirms the house position remains that the Belt balance, unpaid since 2087, is valid under Billing follows the house and remains payable through ISP-2041. No public statement may concede that elapsed time, distributed habitation, or disputed custody alters the balance; [REDACTED] is not a settlement term. If asked, refer the matter to Joint Settlement Authority Ceres and provide the meter history, which is less dramatic than the correspondence.",
+      "tags": [
+        "settlement",
+        "belt",
+        "internal-traffic"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-299",
       "verified": true,
       "audience": "internal"
     }
@@ -19989,6 +20009,28 @@
         "caused_by": null,
         "spawned": [],
         "chain_id": "chain-298",
+        "verified": true,
+        "audience": "internal"
+      }
+    ],
+    "chain-299": [
+      {
+        "id": "ev-2999-11-147",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-20T18:59:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "memo",
+        "title": "Belt Balance: Internal Settlement Position",
+        "body": "In-Space Power confirms the house position remains that the Belt balance, unpaid since 2087, is valid under Billing follows the house and remains payable through ISP-2041. No public statement may concede that elapsed time, distributed habitation, or disputed custody alters the balance; [REDACTED] is not a settlement term. If asked, refer the matter to Joint Settlement Authority Ceres and provide the meter history, which is less dramatic than the correspondence.",
+        "tags": [
+          "settlement",
+          "belt",
+          "internal-traffic"
+        ],
+        "caused_by": null,
+        "spawned": [],
+        "chain_id": "chain-299",
         "verified": true,
         "audience": "internal"
       }

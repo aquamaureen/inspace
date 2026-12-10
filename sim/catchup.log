@@ -23,3 +23,17 @@ To https://github.com/aquamaureen/inspace.git
 [catchup] internal: 1 catch-up pass(es), 2 total
 [catchup] pass 1/2 at 2026-12-10T05:41:01Z
 Built /home/teamops/projects/inspacepower/output with 469 events, 7 personas.
+[main 7b7f51f] 2999.11 internal: 1 staff; chains chain-298..chain-298
+ 5 files changed, 87 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   29dd876..7b7f51f  main -> main
+== internal pass 2999.11 ==
+ internal (memo, ops-central)...
+  + ev-2999-11-146 [memo] ops-central: Night Shift Handoff
+ 1 events: 1 staff; chains chain-298..chain-298
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.11
+ committed and pushed
+ kiosk synced
+[catchup] pass 2/2 at 2026-12-10T05:41:39Z
+Built /home/teamops/projects/inspacepower/output with 470 events, 7 personas.
