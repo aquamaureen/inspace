@@ -2,7 +2,7 @@
   "meta": {
     "project": "inspacepower.com",
     "cycle": "2999.11",
-    "updated": "2999-11-20T18:16:00Z"
+    "updated": "2999-11-20T18:25:00Z"
   },
   "personas": [
     {
@@ -9825,6 +9825,26 @@
       "spawned": [],
       "chain_id": "chain-296",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-146",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-20T18:25:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "memo",
+      "title": "Night Shift Handoff",
+      "body": "In-Space Power confirms the 2999.11 handoff: 214,116,882 active meters remain on the four-second read cadence, with no estimated reads issued. Billing follows the house; [REDACTED: house figure] remains on the exception ledger pending Joint Settlement Authority Ceres review, and payment route ISP-2041 is unchanged. The 1 yottajoule per 41 days draw remains within cycle expectation.",
+      "tags": [
+        "handoff",
+        "shift",
+        "internal-traffic"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-298",
+      "verified": true,
+      "audience": "internal"
     }
   ],
   "chains": {
@@ -19949,6 +19969,28 @@
         "spawned": [],
         "chain_id": "chain-297",
         "verified": true
+      }
+    ],
+    "chain-298": [
+      {
+        "id": "ev-2999-11-146",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-20T18:25:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "memo",
+        "title": "Night Shift Handoff",
+        "body": "In-Space Power confirms the 2999.11 handoff: 214,116,882 active meters remain on the four-second read cadence, with no estimated reads issued. Billing follows the house; [REDACTED: house figure] remains on the exception ledger pending Joint Settlement Authority Ceres review, and payment route ISP-2041 is unchanged. The 1 yottajoule per 41 days draw remains within cycle expectation.",
+        "tags": [
+          "handoff",
+          "shift",
+          "internal-traffic"
+        ],
+        "caused_by": null,
+        "spawned": [],
+        "chain_id": "chain-298",
+        "verified": true,
+        "audience": "internal"
       }
     ]
   }
