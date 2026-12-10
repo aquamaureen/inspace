@@ -9448,6 +9448,86 @@
       "spawned": [],
       "chain_id": "chain-295",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-142",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-20T12:16:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Water Tower Classification",
+      "body": "This meter has read the water tower on Tow Route 4 since the town was moved, and the read remains attached to the structure. Is the tower billed as a structure, or is the town water included in the sum twice? This meter remembers when Ohio had weather, and water had a lower administrative burden.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "water-tower"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-144"
+      ],
+      "chain_id": "chain-296",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-143",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-20T12:41:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "complaint",
+      "title": "Porchlight During the Pulse",
+      "body": "The Sheb's porch light stayed burning through a synchronization pulse, which seems excessive for a town that has already demonstrated it can keep a water tower attached during transit. Central billing will no doubt discover this before the official notice arrives, assuming the notice survives the lag. Please turn it off when the pulse begins, and let the meter read what actually happened.",
+      "tags": [
+        "billing",
+        "sync",
+        "tow-route-4"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-145"
+      ],
+      "chain_id": "chain-297",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-145",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-20T15:41:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Porchlight Pulse Billing",
+      "body": "In-Space Power confirms the Sheb account is billed for the Porchlight energy actually read during the pulse, under the ledger rate of 0.0042 credits/MJ sunward or 0.0114 credits/MJ shade. Billing follows the house. The synchronization pulse and notice lag carry no separate charge; turning the light off at pulse start records no subsequent consumption.",
+      "tags": [
+        "billing",
+        "sync",
+        "tow-route-4"
+      ],
+      "caused_by": "ev-2999-11-143",
+      "spawned": [],
+      "chain_id": "chain-297",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-144",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-20T18:16:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Water Tower Classification",
+      "body": "In-Space Power confirms: Billing follows the house. The Tow Route 4 water tower is billed once under the Corner Main account at 0.0061 credits/MJ sunward or 0.0138 credits/MJ shade. The town water is not included in the sum twice.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "water-tower"
+      ],
+      "caused_by": "ev-2999-11-142",
+      "spawned": [],
+      "chain_id": "chain-296",
+      "verified": true
     }
   ]
 }
