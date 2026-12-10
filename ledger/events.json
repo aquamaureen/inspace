@@ -9568,6 +9568,65 @@
       "chain_id": "chain-299",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-148",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-20T20:15:00Z",
+      "role": "community",
+      "persona_id": "europa-grid",
+      "kind": "complaint",
+      "title": "Synchronization Pulse Complaint",
+      "body": "Cycle 2999.11, second 18,442: We observed a porch light burning through the synchronization pulse. Billing follows the house, and Europa pays its own bill, but we recommend switching it off before the next pulse.",
+      "tags": [
+        "billing",
+        "sync",
+        "porchlight"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-150"
+      ],
+      "chain_id": "chain-300",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-149",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-20T20:54:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "comment",
+      "title": "First Light, Read Plain",
+      "body": "A new settlement asks what First Light actually covers. It covers the read, not the meter, the hull, or any beam-shadow your towed structures cast across my route, for the first 3 cycles. After that, billing follows the house, as it always has.",
+      "tags": [
+        "first-light",
+        "rates",
+        "tow-route"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-301",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-150",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T00:15:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Porchlight Pulse Billing",
+      "body": "In-Space Power confirms: Billing follows the house. The Europa account is billed through payment route ISP-2041 for the porch light's measured consumption at the Porchlight rate, 0.0042 credits/MJ sunward or 0.0114 credits/MJ in shade. The synchronization pulse itself is not a separate charge, and switching the light off before the next pulse prevents further porchlight consumption from being recorded.",
+      "tags": [
+        "billing",
+        "sync",
+        "porchlight"
+      ],
+      "caused_by": "ev-2999-11-148",
+      "spawned": [],
+      "chain_id": "chain-300",
+      "verified": true
     }
   ]
 }
