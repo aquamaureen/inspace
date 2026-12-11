@@ -90,3 +90,18 @@ To https://github.com/aquamaureen/inspace.git
 [catchup] internal: 0 catch-up pass(es), 1 total
 [catchup] pass 1/1 at 2026-12-11T05:41:01Z
 Built /home/teamops/projects/inspacepower/output with 477 events, 7 personas.
+[main fefa688] 2999.11 internal: 1 staff; chains chain-304..chain-304
+ 5 files changed, 84 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   4bd0ec4..fefa688  main -> main
+== internal pass 2999.11 ==
+ internal (misdirected, ops-central)...
+  + ev-2999-11-154 [misdirected] ops-central: House Channel Misroute: Yard Glass
+ 1 events: 1 staff; chains chain-304..chain-304
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.11
+ committed and pushed
+ kiosk synced
+[catchup] service: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2026-12-11T12:23:01Z
+Built /home/teamops/projects/inspacepower/output with 480 events, 7 personas.

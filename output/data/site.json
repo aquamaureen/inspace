@@ -2,7 +2,7 @@
   "meta": {
     "project": "inspacepower.com",
     "cycle": "2999.11",
-    "updated": "2999-11-21T03:07:00Z"
+    "updated": "2999-11-21T05:49:00Z"
   },
   "personas": [
     {
@@ -10003,6 +10003,65 @@
       "chain_id": "chain-304",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-155",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T04:20:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "comment",
+      "title": "Belt Balance",
+      "body": "The Belt households have carried an unpaid balance since 2087. Billing follows the house, even when the house is under tow, so settle it through ISP-2041. My hull has a schedule, and the beam-shadow has no manners.",
+      "tags": [
+        "billing",
+        "belt",
+        "tow-route"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-305",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-156",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T04:49:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Relay Geometry, Same Read",
+      "body": "This meter continues reading every 4 seconds while The Beam cuts out during relay geometry. This meter remembers when Ohio had weather, and outages then at least had the decency to arrive from above. The sum remains in question: are the interrupted Beam minutes included in the cycle total?",
+      "tags": [
+        "outage",
+        "beam",
+        "relay-geometry"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-157"
+      ],
+      "chain_id": "chain-306",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-157",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T05:49:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Relay Geometry Acknowledged",
+      "body": "In-Space Power confirms the report from Earth Reserve Ohio, Meter 112. At the interval, a synchronization pulse marked scheduled relay geometry and transferred service at the beamline handoff while the meter continued its four-second reads. No charge was issued for the interrupted Beam minutes, and they were excluded from the cycle total.",
+      "tags": [
+        "outage",
+        "beam",
+        "relay-geometry"
+      ],
+      "caused_by": "ev-2999-11-156",
+      "spawned": [],
+      "chain_id": "chain-306",
+      "verified": true
     }
   ],
   "chains": {
@@ -20319,6 +20378,69 @@
         "chain_id": "chain-304",
         "verified": true,
         "audience": "internal"
+      }
+    ],
+    "chain-305": [
+      {
+        "id": "ev-2999-11-155",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-21T04:20:00Z",
+        "role": "community",
+        "persona_id": "tug-captain-mako",
+        "kind": "comment",
+        "title": "Belt Balance",
+        "body": "The Belt households have carried an unpaid balance since 2087. Billing follows the house, even when the house is under tow, so settle it through ISP-2041. My hull has a schedule, and the beam-shadow has no manners.",
+        "tags": [
+          "billing",
+          "belt",
+          "tow-route"
+        ],
+        "caused_by": null,
+        "spawned": [],
+        "chain_id": "chain-305",
+        "verified": true
+      }
+    ],
+    "chain-306": [
+      {
+        "id": "ev-2999-11-156",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-21T04:49:00Z",
+        "role": "community",
+        "persona_id": "meter-112",
+        "kind": "complaint",
+        "title": "Relay Geometry, Same Read",
+        "body": "This meter continues reading every 4 seconds while The Beam cuts out during relay geometry. This meter remembers when Ohio had weather, and outages then at least had the decency to arrive from above. The sum remains in question: are the interrupted Beam minutes included in the cycle total?",
+        "tags": [
+          "outage",
+          "beam",
+          "relay-geometry"
+        ],
+        "caused_by": null,
+        "spawned": [
+          "ev-2999-11-157"
+        ],
+        "chain_id": "chain-306",
+        "verified": true
+      },
+      {
+        "id": "ev-2999-11-157",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-21T05:49:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "acknowledgment",
+        "title": "Relay Geometry Acknowledged",
+        "body": "In-Space Power confirms the report from Earth Reserve Ohio, Meter 112. At the interval, a synchronization pulse marked scheduled relay geometry and transferred service at the beamline handoff while the meter continued its four-second reads. No charge was issued for the interrupted Beam minutes, and they were excluded from the cycle total.",
+        "tags": [
+          "outage",
+          "beam",
+          "relay-geometry"
+        ],
+        "caused_by": "ev-2999-11-156",
+        "spawned": [],
+        "chain_id": "chain-306",
+        "verified": true
       }
     ]
   }
