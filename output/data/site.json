@@ -2,7 +2,7 @@
   "meta": {
     "project": "inspacepower.com",
     "cycle": "2999.11",
-    "updated": "2999-11-21T03:03:00Z"
+    "updated": "2999-11-21T03:07:00Z"
   },
   "personas": [
     {
@@ -9983,6 +9983,26 @@
       "spawned": [],
       "chain_id": "chain-303",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-154",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T03:07:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "misdirected",
+      "title": "House Channel Misroute: Yard Glass",
+      "body": "In-Space Power confirms the yard-glass lanterns are to be set out at 19:00 for Aunt Lio's observance. Please use the blue markers, not the tariff flags, and do not let the children rename the west one again. R.",
+      "tags": [
+        "personal",
+        "internal",
+        "misdirected"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-304",
+      "verified": true,
+      "audience": "internal"
     }
   ],
   "chains": {
@@ -20277,6 +20297,28 @@
         "spawned": [],
         "chain_id": "chain-303",
         "verified": true
+      }
+    ],
+    "chain-304": [
+      {
+        "id": "ev-2999-11-154",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-21T03:07:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "misdirected",
+        "title": "House Channel Misroute: Yard Glass",
+        "body": "In-Space Power confirms the yard-glass lanterns are to be set out at 19:00 for Aunt Lio's observance. Please use the blue markers, not the tariff flags, and do not let the children rename the west one again. R.",
+        "tags": [
+          "personal",
+          "internal",
+          "misdirected"
+        ],
+        "caused_by": null,
+        "spawned": [],
+        "chain_id": "chain-304",
+        "verified": true,
+        "audience": "internal"
       }
     ]
   }
