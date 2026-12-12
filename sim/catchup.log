@@ -124,3 +124,22 @@ To https://github.com/aquamaureen/inspace.git
 [catchup] service: 0 catch-up pass(es), 1 total
 [catchup] pass 1/1 at 2026-12-12T00:23:01Z
 Built /home/teamops/projects/inspacepower/output with 483 events, 7 personas.
+[main 0dd5a40] 2999.11 service: 2 community, 1 staff; chains chain-307..chain-307
+ 5 files changed, 203 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   ff3b758..0dd5a40  main -> main
+== service pass 2999.11 ==
+ community noise (halverson-green, complaint)...
+  + ev-2999-11-158 [complaint] halverson-green: Shade Is Not a Weather Event
+ community noise (new-sheboygan-clerk, comment)...
+  + ev-2999-11-159 [comment] new-sheboygan-clerk: First Light, in Plain Terms
+ spawn rule rate-dispute-answer -> ops-central acknowledgment...
+  + ev-2999-11-160 [acknowledgment] ops-central: Shade Rate Acknowledged
+ 3 events: 2 community, 1 staff; chains chain-307..chain-307
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.11
+ committed and pushed
+ kiosk synced
+[catchup] internal: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2026-12-12T05:41:01Z
+Built /home/teamops/projects/inspacepower/output with 484 events, 7 personas.

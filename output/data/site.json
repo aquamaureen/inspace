@@ -2,7 +2,7 @@
   "meta": {
     "project": "inspacepower.com",
     "cycle": "2999.11",
-    "updated": "2999-11-21T08:54:00Z"
+    "updated": "2999-11-21T09:39:00Z"
   },
   "personas": [
     {
@@ -10121,6 +10121,26 @@
       "spawned": [],
       "chain_id": "chain-307",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-161",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T09:39:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "memo",
+      "title": "Belt Balance Position",
+      "body": "In-Space Power confirms the Belt balance remains recorded as unpaid since 2087 under the principle that billing follows the house, with payment route ISP-2041 still available under Joint Settlement Authority Ceres. The house position is that the account is open, collectible, and not a metering error, despite [REDACTED]. Public statements may not concede that the balance is extinguished, waived, or administratively fictional.",
+      "tags": [
+        "settlement",
+        "belt",
+        "billing"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-309",
+      "verified": true,
+      "audience": "internal"
     }
   ],
   "chains": {
@@ -20563,6 +20583,28 @@
         "spawned": [],
         "chain_id": "chain-308",
         "verified": true
+      }
+    ],
+    "chain-309": [
+      {
+        "id": "ev-2999-11-161",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-21T09:39:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "memo",
+        "title": "Belt Balance Position",
+        "body": "In-Space Power confirms the Belt balance remains recorded as unpaid since 2087 under the principle that billing follows the house, with payment route ISP-2041 still available under Joint Settlement Authority Ceres. The house position is that the account is open, collectible, and not a metering error, despite [REDACTED]. Public statements may not concede that the balance is extinguished, waived, or administratively fictional.",
+        "tags": [
+          "settlement",
+          "belt",
+          "billing"
+        ],
+        "caused_by": null,
+        "spawned": [],
+        "chain_id": "chain-309",
+        "verified": true,
+        "audience": "internal"
       }
     ]
   }
