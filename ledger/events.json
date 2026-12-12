@@ -9765,6 +9765,65 @@
       "spawned": [],
       "chain_id": "chain-306",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-158",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T06:54:00Z",
+      "role": "community",
+      "persona_id": "halverson-green",
+      "kind": "complaint",
+      "title": "Shade Is Not a Weather Event",
+      "body": "I object to the Porchlight shade rate of 0.0114 credits per MJ when the second town on Tow Route 4 is sitting in the shadow cast by the first, which seems less like a natural condition than a billing arrangement. My meter ISP-TR4-HG-044 reads every four seconds, but I distrust automatic reads and keep the paper statements, as I did before the cornfield became a hydroponic bay, so I can see plainly what the shadow is costing us.",
+      "tags": [
+        "rate-dispute",
+        "shade",
+        "tow-route-4"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-160"
+      ],
+      "chain_id": "chain-307",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-159",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T07:29:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "comment",
+      "title": "First Light, in Plain Terms",
+      "body": "A new settlement asks what First Light actually covers, since the notice says its reads are not billed for the first three cycles. Central billing may clarify this before the official notice reaches the Sheb, assuming the usual lag. Our water tower made it, at least, so we have one thing settled.",
+      "tags": [
+        "first-light",
+        "rates",
+        "settlements"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-308",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-160",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T08:54:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Shade Rate Acknowledged",
+      "body": "In-Space Power confirms the Porchlight tariff is 0.0042 credits per MJ sunward and 0.0114 credits per MJ in shade, because billing follows the house. Corner Main is 0.0061/0.0138 credits per MJ, Underway is flat at 0.0088, and First Light reads are not billed for the first 3 cycles. Automatic reads occur every 4 seconds, but paper statements do not alter the applicable tariff.",
+      "tags": [
+        "rate-dispute",
+        "shade",
+        "tow-route-4"
+      ],
+      "caused_by": "ev-2999-11-158",
+      "spawned": [],
+      "chain_id": "chain-307",
+      "verified": true
     }
   ]
 }
