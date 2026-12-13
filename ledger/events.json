@@ -9983,6 +9983,65 @@
       "chain_id": "chain-314",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-169",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T19:53:00Z",
+      "role": "community",
+      "persona_id": "halverson-green",
+      "kind": "complaint",
+      "title": "Missed at the Interchange",
+      "body": "I have checked the paper statement against the meter, and the Tow Route 4 interchange was missed, leaving us in the dark stretch long enough for the hydroponic bay to remind me that it used to be a cornfield. Since automatic reads are very certain right up until they are not, I would like to know whether the Underway account, the interchange operator, or the house pays for those unlit minutes.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "underway"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-171"
+      ],
+      "chain_id": "chain-315",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-170",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T19:59:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "comment",
+      "title": "First Light Has One Free Read Left",
+      "body": "The Sheb's First Light settlement is approaching its third and final free cycle, so households should check their account before the free part becomes a historical footnote. This notice arrived late, as official notices do when they travel farther than the water tower, but the water tower made it. After that, billing follows the house through ISP-2041 under Joint Settlement Authority Ceres, which is a great deal of machinery to say please read the line.",
+      "tags": [
+        "first-light",
+        "rates",
+        "new-sheboygan"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-316",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-171",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T23:53:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Tow Route 4 Interchange Acknowledgment",
+      "body": "In-Space Power confirms the Tow Route 4 interchange was missed on the Underway account during a synchronization pulse: scheduled relay geometry held the interchange between beamline handoffs for the interval. The automatic read was valid, and the dark stretch was a real unlit interval rather than an estimated reading. No charge was issued for those minutes.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "underway"
+      ],
+      "caused_by": "ev-2999-11-169",
+      "spawned": [],
+      "chain_id": "chain-315",
+      "verified": true
     }
   ]
 }
