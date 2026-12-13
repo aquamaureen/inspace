@@ -2,7 +2,7 @@
   "meta": {
     "project": "inspacepower.com",
     "cycle": "2999.11",
-    "updated": "2999-11-21T11:58:00Z"
+    "updated": "2999-11-21T18:24:00Z"
   },
   "personas": [
     {
@@ -10199,6 +10199,65 @@
       "caused_by": "ev-2999-11-162",
       "spawned": [],
       "chain_id": "chain-310",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-165",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T13:24:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "complaint",
+      "title": "Sunlight, With a Battery In Between",
+      "body": "The Sheb would like to know whether stored light counts as sunlight when the sunward rate is being calculated, or whether central billing considers a battery to be shade with paperwork. We have waited through the usual lag in official notices, and the water tower made it this far, so a ruling should be possible. Please settle this before our townsfolk are charged extra for light that already reached us.",
+      "tags": [
+        "rate-dispute",
+        "stored-light",
+        "new-sheboygan"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-167"
+      ],
+      "chain_id": "chain-312",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-166",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T13:55:00Z",
+      "role": "community",
+      "persona_id": "halverson-green",
+      "kind": "comment",
+      "title": "Belt Balance",
+      "body": "The Belt households' balance has been unpaid since 2087, which is a long time for a temporary matter, even by Tow Route 4 standards. I do not trust automatic reads, though they arrive every four seconds, and I keep the paper statements beside the old cornfield records, from before the cornfield became a hydroponic bay. Billing follows the house, apparently even when the house has had nearly three centuries to remember.",
+      "tags": [
+        "billing",
+        "belt",
+        "paper-statements"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-313",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-167",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-21T18:24:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Stored Light Is Shade",
+      "body": "In-Space Power confirms stored light is billed at the shade rate, regardless of whether sunlight entered the battery earlier, because billing follows the house. Porchlight is 0.0042 credits/MJ sunward and 0.0114 shade; Corner Main is 0.0061 sunward and 0.0138 shade; Underway is 0.0088 flat, and First Light reads are not billed for the first 3 cycles. The battery may retain sunlight, but it does not retain the sunward tariff.",
+      "tags": [
+        "rate-dispute",
+        "stored-light",
+        "new-sheboygan"
+      ],
+      "caused_by": "ev-2999-11-165",
+      "spawned": [],
+      "chain_id": "chain-312",
       "verified": true
     }
   ],
@@ -20726,6 +20785,69 @@
         "caused_by": null,
         "spawned": [],
         "chain_id": "chain-311",
+        "verified": true
+      }
+    ],
+    "chain-312": [
+      {
+        "id": "ev-2999-11-165",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-21T13:24:00Z",
+        "role": "community",
+        "persona_id": "new-sheboygan-clerk",
+        "kind": "complaint",
+        "title": "Sunlight, With a Battery In Between",
+        "body": "The Sheb would like to know whether stored light counts as sunlight when the sunward rate is being calculated, or whether central billing considers a battery to be shade with paperwork. We have waited through the usual lag in official notices, and the water tower made it this far, so a ruling should be possible. Please settle this before our townsfolk are charged extra for light that already reached us.",
+        "tags": [
+          "rate-dispute",
+          "stored-light",
+          "new-sheboygan"
+        ],
+        "caused_by": null,
+        "spawned": [
+          "ev-2999-11-167"
+        ],
+        "chain_id": "chain-312",
+        "verified": true
+      },
+      {
+        "id": "ev-2999-11-167",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-21T18:24:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "acknowledgment",
+        "title": "Stored Light Is Shade",
+        "body": "In-Space Power confirms stored light is billed at the shade rate, regardless of whether sunlight entered the battery earlier, because billing follows the house. Porchlight is 0.0042 credits/MJ sunward and 0.0114 shade; Corner Main is 0.0061 sunward and 0.0138 shade; Underway is 0.0088 flat, and First Light reads are not billed for the first 3 cycles. The battery may retain sunlight, but it does not retain the sunward tariff.",
+        "tags": [
+          "rate-dispute",
+          "stored-light",
+          "new-sheboygan"
+        ],
+        "caused_by": "ev-2999-11-165",
+        "spawned": [],
+        "chain_id": "chain-312",
+        "verified": true
+      }
+    ],
+    "chain-313": [
+      {
+        "id": "ev-2999-11-166",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-21T13:55:00Z",
+        "role": "community",
+        "persona_id": "halverson-green",
+        "kind": "comment",
+        "title": "Belt Balance",
+        "body": "The Belt households' balance has been unpaid since 2087, which is a long time for a temporary matter, even by Tow Route 4 standards. I do not trust automatic reads, though they arrive every four seconds, and I keep the paper statements beside the old cornfield records, from before the cornfield became a hydroponic bay. Billing follows the house, apparently even when the house has had nearly three centuries to remember.",
+        "tags": [
+          "billing",
+          "belt",
+          "paper-statements"
+        ],
+        "caused_by": null,
+        "spawned": [],
+        "chain_id": "chain-313",
         "verified": true
       }
     ]
