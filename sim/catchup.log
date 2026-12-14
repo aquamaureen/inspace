@@ -230,3 +230,24 @@ To https://github.com/aquamaureen/inspace.git
 [catchup] service: 0 catch-up pass(es), 1 total
 [catchup] pass 1/1 at 2026-12-14T00:23:01Z
 Built /home/teamops/projects/inspacepower/output with 498 events, 7 personas.
+[main 5a35655] 2999.11 service: 2 community, 2 staff; chains chain-317..chain-318
+ 5 files changed, 266 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   2a1cb8a..5a35655  main -> main
+== service pass 2999.11 ==
+ community noise (tug-captain-mako, complaint)...
+  + ev-2999-11-172 [complaint] tug-captain-mako: Porch Light, Bad Timing
+ community noise (europa-grid, complaint)...
+  + ev-2999-11-173 [complaint] europa-grid: Water Tower Classification
+ spawn rule billing-answer -> ops-central acknowledgment...
+  + ev-2999-11-174 [acknowledgment] ops-central: Porchlight Timing Clarified
+ spawn rule billing-answer -> ops-central acknowledgment...
+  + ev-2999-11-175 [acknowledgment] ops-central: Water Tower Classification
+ 4 events: 2 community, 2 staff; chains chain-317..chain-318
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.11
+ committed and pushed
+ kiosk synced
+[catchup] internal: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2026-12-14T05:41:01Z
+Built /home/teamops/projects/inspacepower/output with 499 events, 7 personas.
