@@ -10042,6 +10042,86 @@
       "spawned": [],
       "chain_id": "chain-315",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-172",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-22T01:08:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "complaint",
+      "title": "Porch Light, Bad Timing",
+      "body": "Somebody on Dredge-Clear left a porch light burning through the synchronization pulse. The light survived, the pulse did not, and my tow spent three minutes in beam-shadow behind a house billing itself as awake. Billing follows the house, apparently, even when the house is asleep at the switch.",
+      "tags": [
+        "billing",
+        "sync",
+        "tow-route-4"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-174"
+      ],
+      "chain_id": "chain-317",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-173",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-22T01:37:00Z",
+      "role": "community",
+      "persona_id": "europa-grid",
+      "kind": "complaint",
+      "title": "Water Tower Classification",
+      "body": "Cycle 2999.11, second 0. We request confirmation whether a town water tower on Tow Route 4 is billed as a structure or separately, since billing follows the house. Europa pays its own bill and would prefer the tower do likewise.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "tariff"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-175"
+      ],
+      "chain_id": "chain-318",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-174",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-22T04:08:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Porchlight Timing Clarified",
+      "body": "In-Space Power confirms the Dredge-Clear Porchlight account is billed for metered consumption at 0.0042 credits/MJ sunward or 0.0114 credits/MJ in shade. The failed synchronization pulse and the tow's unconsumed three minutes in beam-shadow are not billed to the house. Billing follows the house, including when the house is awake only by meter.",
+      "tags": [
+        "billing",
+        "sync",
+        "tow-route-4"
+      ],
+      "caused_by": "ev-2999-11-172",
+      "spawned": [],
+      "chain_id": "chain-317",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-175",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-22T04:37:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Water Tower Classification",
+      "body": "In-Space Power confirms the Tow Route 4 water tower is billed as a separate structure under the Corner Main account, at 0.0061 credits/MJ sunward and 0.0138 credits/MJ in shade. Billing follows the house, but in this case the tower is the house for its own meter. The town residence account is not billed for tower consumption, and Europa remains responsible for its own bill.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "tariff"
+      ],
+      "caused_by": "ev-2999-11-173",
+      "spawned": [],
+      "chain_id": "chain-318",
+      "verified": true
     }
   ]
 }

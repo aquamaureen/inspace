@@ -211,3 +211,22 @@ To https://github.com/aquamaureen/inspace.git
 [catchup] service: 0 catch-up pass(es), 1 total
 [catchup] pass 1/1 at 2026-12-13T12:23:01Z
 Built /home/teamops/projects/inspacepower/output with 494 events, 7 personas.
+[main 2a1cb8a] 2999.11 service: 2 community, 1 staff; chains chain-315..chain-315
+ 5 files changed, 199 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   e0b6691..2a1cb8a  main -> main
+== service pass 2999.11 ==
+ community noise (halverson-green, complaint)...
+  + ev-2999-11-169 [complaint] halverson-green: Missed at the Interchange
+ community noise (new-sheboygan-clerk, comment)...
+  + ev-2999-11-170 [comment] new-sheboygan-clerk: First Light Has One Free Read Left
+ spawn rule outage-ack -> ops-central acknowledgment...
+  + ev-2999-11-171 [acknowledgment] ops-central: Tow Route 4 Interchange Acknowledgment
+ 3 events: 2 community, 1 staff; chains chain-315..chain-315
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.11
+ committed and pushed
+ kiosk synced
+[catchup] service: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2026-12-14T00:23:01Z
+Built /home/teamops/projects/inspacepower/output with 498 events, 7 personas.
