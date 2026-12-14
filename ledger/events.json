@@ -10142,6 +10142,65 @@
       "chain_id": "chain-319",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-177",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-22T06:37:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "comment",
+      "title": "Active Meters, Still Active",
+      "body": "The Sheb is presently counted among 214,116,882 active meters, which is a lot of little metal witnesses. Does that number ever go down, or does central billing simply keep finding new ways to count us? Official notice arrived late, as usual, but the water tower made it.",
+      "tags": [
+        "meters",
+        "comment",
+        "central-billing"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-320",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-178",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-22T07:23:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Shadowed town, separate sum",
+      "body": "This meter records the shade charge for a town sitting in the shadow of another town on Tow Route 4. The shade tariff is 0.0114 credits per MJ under Porchlight, while the obstruction belongs to a neighboring settlement and not to this meter. What is the sum being charged for darkness already supplied by another town?",
+      "tags": [
+        "rate-dispute",
+        "shade",
+        "tow-route-4"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-179"
+      ],
+      "chain_id": "chain-321",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-179",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-22T09:23:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Shade follows the house",
+      "body": "In-Space Power confirms billing follows the house, so the applicable darkness charge is 0.0114 credits/MJ under Porchlight. Porchlight is 0.0042/0.0114 credits/MJ sunward/shade, Corner Main is 0.0061/0.0138, Underway is 0.0088 flat, and First Light is read not billed for the first 3 cycles. The neighboring town may supply the obstruction, but it does not supply this meter's tariff.",
+      "tags": [
+        "rate-dispute",
+        "shade",
+        "tow-route-4"
+      ],
+      "caused_by": "ev-2999-11-178",
+      "spawned": [],
+      "chain_id": "chain-321",
+      "verified": true
     }
   ]
 }
