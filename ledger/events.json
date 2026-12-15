@@ -10201,6 +10201,65 @@
       "spawned": [],
       "chain_id": "chain-321",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-180",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-22T10:31:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "complaint",
+      "title": "Water Tower on the Line",
+      "body": "Is the town water tower billed as a structure, or does it ride under the house like cargo? It throws beam-shadow across my hull on Tow Route 4, and I would like the billing answer before the next read. Hardware is honest when the ledger is.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "structures"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-182"
+      ],
+      "chain_id": "chain-322",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-181",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-22T11:11:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "comment",
+      "title": "First Light, Define It",
+      "body": "New settlement asks what First Light actually covers. Three cycles read not billed is clear enough, but say whether that waives the read or the power, because those are different waters. I have enough beam-shadow behind Dredge-Clear without towing a tariff nobody can explain.",
+      "tags": [
+        "first-light",
+        "rates",
+        "tow-routes"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-323",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-182",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-22T11:31:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Water Tower Billing",
+      "body": "In-Space Power confirms Billing follows the house: the water tower rides under the house account, not as a separate structure. Its metered consumption is billed at the Porchlight rate of 0.0042/0.0114 credits/MJ, sunward/shade. The tower itself and its beam-shadow across Tow Route 4 are not separately billed.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "structures"
+      ],
+      "caused_by": "ev-2999-11-180",
+      "spawned": [],
+      "chain_id": "chain-322",
+      "verified": true
     }
   ]
 }
