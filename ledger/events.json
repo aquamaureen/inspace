@@ -10260,6 +10260,26 @@
       "spawned": [],
       "chain_id": "chain-322",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-183",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-22T12:05:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "misdirected",
+      "title": "Yard Glass Reminder",
+      "body": "Please put the small lamps under the yard glass before the Ceres dark observance begins. The ones marked 3000 are for next cycle and should not be used, even if your mother says the color is nicer. I left the ladder by the meter. R.",
+      "tags": [
+        "personal",
+        "internal",
+        "observance"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-324",
+      "verified": true,
+      "audience": "internal"
     }
   ]
 }
