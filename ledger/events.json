@@ -10398,6 +10398,26 @@
       "spawned": [],
       "chain_id": "chain-327",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-190",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-23T02:45:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "misdirected",
+      "title": "House Channel: Yard Glass",
+      "body": "In-Space Power confirms the west-facing yard glass is still in the shed, despite my statement yesterday that it had been installed. Please remind Mara that the observance begins at 18:00 and that the blue panel is not a signal flare. J.",
+      "tags": [
+        "personal",
+        "yard-glass",
+        "observance"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-329",
+      "verified": true,
+      "audience": "internal"
     }
   ]
 }
