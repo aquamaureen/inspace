@@ -2,7 +2,7 @@
   "meta": {
     "project": "inspacepower.com",
     "cycle": "2999.11",
-    "updated": "2999-11-22T19:37:00Z"
+    "updated": "2999-11-23T02:14:00Z"
   },
   "personas": [
     {
@@ -10635,6 +10635,65 @@
       "caused_by": "ev-2999-11-185",
       "spawned": [],
       "chain_id": "chain-326",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-187",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-22T21:14:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Water Tower Structure Read",
+      "body": "This meter asks whether the town water tower is billed as a structure under billing follows the house. It has no porch, but it has a meter, and this meter remembers when Ohio had weather. The sum should be stated for Tow Route 4.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "water-tower"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-189"
+      ],
+      "chain_id": "chain-327",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-188",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-22T21:32:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "comment",
+      "title": "Cycle Review Filed",
+      "body": "The Joint Settlement Authority Ceres has filed the 2999.11 cycle for review, so the Sheb will be checking whether the numbers follow the houses as advertised. Official notices are still arriving with enough lag to let a water tower age, but ours made the tow and remains on watch. Central billing may explain the result when it gets here, and we will read the filing before agreeing with it.",
+      "tags": [
+        "regulator",
+        "statement",
+        "cycle-review"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-328",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-189",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-23T02:14:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Tow Route 4 Water Tower Billing",
+      "body": "In-Space Power confirms the Tow Route 4 water tower is billed through the town's Corner Main account at 0.0061 credits/MJ sunward or 0.0138 credits/MJ in shade. Billing follows the house: the billed sum is the tower meter's measured consumption at that rate, added to the town account. The tower structure itself is not billed as a separate account, whether or not it has a porch.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "water-tower"
+      ],
+      "caused_by": "ev-2999-11-187",
+      "spawned": [],
+      "chain_id": "chain-327",
       "verified": true
     }
   ],
@@ -21628,6 +21687,69 @@
         "caused_by": "ev-2999-11-185",
         "spawned": [],
         "chain_id": "chain-326",
+        "verified": true
+      }
+    ],
+    "chain-327": [
+      {
+        "id": "ev-2999-11-187",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-22T21:14:00Z",
+        "role": "community",
+        "persona_id": "meter-112",
+        "kind": "complaint",
+        "title": "Water Tower Structure Read",
+        "body": "This meter asks whether the town water tower is billed as a structure under billing follows the house. It has no porch, but it has a meter, and this meter remembers when Ohio had weather. The sum should be stated for Tow Route 4.",
+        "tags": [
+          "billing",
+          "tow-route-4",
+          "water-tower"
+        ],
+        "caused_by": null,
+        "spawned": [
+          "ev-2999-11-189"
+        ],
+        "chain_id": "chain-327",
+        "verified": true
+      },
+      {
+        "id": "ev-2999-11-189",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-23T02:14:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "acknowledgment",
+        "title": "Tow Route 4 Water Tower Billing",
+        "body": "In-Space Power confirms the Tow Route 4 water tower is billed through the town's Corner Main account at 0.0061 credits/MJ sunward or 0.0138 credits/MJ in shade. Billing follows the house: the billed sum is the tower meter's measured consumption at that rate, added to the town account. The tower structure itself is not billed as a separate account, whether or not it has a porch.",
+        "tags": [
+          "billing",
+          "tow-route-4",
+          "water-tower"
+        ],
+        "caused_by": "ev-2999-11-187",
+        "spawned": [],
+        "chain_id": "chain-327",
+        "verified": true
+      }
+    ],
+    "chain-328": [
+      {
+        "id": "ev-2999-11-188",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-22T21:32:00Z",
+        "role": "community",
+        "persona_id": "new-sheboygan-clerk",
+        "kind": "comment",
+        "title": "Cycle Review Filed",
+        "body": "The Joint Settlement Authority Ceres has filed the 2999.11 cycle for review, so the Sheb will be checking whether the numbers follow the houses as advertised. Official notices are still arriving with enough lag to let a water tower age, but ours made the tow and remains on watch. Central billing may explain the result when it gets here, and we will read the filing before agreeing with it.",
+        "tags": [
+          "regulator",
+          "statement",
+          "cycle-review"
+        ],
+        "caused_by": null,
+        "spawned": [],
+        "chain_id": "chain-328",
         "verified": true
       }
     ]
