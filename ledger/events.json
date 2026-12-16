@@ -10418,6 +10418,65 @@
       "chain_id": "chain-329",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-191",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-23T04:26:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "comment",
+      "title": "Before the Cornfields",
+      "body": "A historian has requested read records from before the cornfields. This meter can provide its reads from 2091-03-14 onward; estimates are not among them. The sum may be checked against the archive, as it should be, although this meter remembers when Ohio had weather.",
+      "tags": [
+        "history",
+        "meters",
+        "archives"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-330",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-192",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-23T04:58:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "complaint",
+      "title": "Water Tower Classification",
+      "body": "The Sheb's water tower made the tow, so we would like to know whether it is billed as a structure or simply considered a tall part of the house. Central notices are arriving with the usual lag, which gives us time to worry about it from several angles. Please advise before somebody sends the tower a separate account.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "water-tower"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-193"
+      ],
+      "chain_id": "chain-331",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-193",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-23T05:58:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Water Tower Classification",
+      "body": "In-Space Power confirms the Sheb's water tower remains on the house account. Billing follows the house, so the structure is billed under the Porchlight entry at 0.0042 credits/MJ sunward or 0.0114 credits/MJ in shade. No separate tower account will be issued.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "water-tower"
+      ],
+      "caused_by": "ev-2999-11-192",
+      "spawned": [],
+      "chain_id": "chain-331",
+      "verified": true
     }
   ]
 }
