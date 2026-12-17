@@ -10477,6 +10477,86 @@
       "spawned": [],
       "chain_id": "chain-331",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-194",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-23T07:29:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "complaint",
+      "title": "Underway Rate, Stationary Complaint",
+      "body": "The Sheb was docked in another town's shadow long enough for the water tower to admire it, yet the haulage meter kept us on the flat Underway rate of 0.0088 credits per MJ. Billing follows the house, we are told, which is sensible, so perhaps the billing notice can follow the house too and explain why a stationary town is paying like a ship. The official notice arrived after the shadow moved, as usual.",
+      "tags": [
+        "rate-dispute",
+        "tug",
+        "underway"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-196"
+      ],
+      "chain_id": "chain-332",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-195",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-23T08:04:00Z",
+      "role": "community",
+      "persona_id": "halverson-green",
+      "kind": "complaint",
+      "title": "Water Tower Structure",
+      "body": "I would like to know whether the town water tower is billed as a structure, since billing follows the house and the tower has been here longer than most of the houses. The cornfield that is now a hydroponic bay was at least plainly visible, while the automatic reads are not, so I keep my paper statements. Please advise before the next cycle quietly assigns the tower a Porchlight plan.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "water-tower"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-197"
+      ],
+      "chain_id": "chain-333",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-196",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-23T08:29:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Underway Classification Confirmed",
+      "body": "In-Space Power confirms the Sheb remains billed under the house's Underway classification while docked, because Billing follows the house and shadow does not alter the house. Porchlight is 0.0042 credits/MJ sunward and 0.0114 credits/MJ shade; Corner Main is 0.0061 sunward and 0.0138 shade. Underway is flat at 0.0088 credits/MJ. First Light reads are not billed for the first 3 cycles, which is a commencement provision, not a shadow adjustment.",
+      "tags": [
+        "rate-dispute",
+        "tug",
+        "underway"
+      ],
+      "caused_by": "ev-2999-11-194",
+      "spawned": [],
+      "chain_id": "chain-332",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-197",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-23T12:04:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Water Tower Billing",
+      "body": "In-Space Power confirms the water tower is billed as its own metered structure under the Corner Main account. Billing follows the house, at 0.0061 credits/MJ sunward and 0.0138 credits/MJ shade. The tower's electricity is billed, while its water volume and Porchlight household classification are not.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "water-tower"
+      ],
+      "caused_by": "ev-2999-11-195",
+      "spawned": [],
+      "chain_id": "chain-333",
+      "verified": true
     }
   ]
 }
