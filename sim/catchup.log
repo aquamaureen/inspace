@@ -465,3 +465,18 @@ To https://github.com/aquamaureen/inspace.git
 [catchup] internal: 0 catch-up pass(es), 1 total
 [catchup] pass 1/1 at 2026-12-18T05:41:02Z
 Built /home/teamops/projects/inspacepower/output with 528 events, 7 personas.
+[main 562c471] 2999.11 internal: 1 staff; chains chain-339..chain-339
+ 5 files changed, 84 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   99c998b..562c471  main -> main
+== internal pass 2999.11 ==
+ internal (transcript, ops-central)...
+  + ev-2999-11-205 [transcript] ops-central: Scheduling Clarification
+ 1 events: 1 staff; chains chain-339..chain-339
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.11
+ committed and pushed
+ kiosk synced
+[catchup] service: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2026-12-18T12:23:01Z
+Built /home/teamops/projects/inspacepower/output with 531 events, 7 personas.
