@@ -2,7 +2,7 @@
   "meta": {
     "project": "inspacepower.com",
     "cycle": "2999.11",
-    "updated": "2999-11-23T23:35:00Z"
+    "updated": "2999-11-24T00:16:00Z"
   },
   "personas": [
     {
@@ -10992,6 +10992,26 @@
       "spawned": [],
       "chain_id": "chain-337",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-205",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-24T00:16:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "transcript",
+      "title": "Scheduling Clarification",
+      "body": "DISPATCH: In-Space Power confirms the 2999.11 freeze-window notice is scheduled for 04:00, unless Record prefers the phrase \"scheduled at 04:00.\"\nRECORD: The phrase is not the issue. Use \"at 04:00\"; \"for\" implies the notice may arrive with the hour.\nDISPATCH: Accepted. No public business is decided by this distinction, which is why it has occupied the morning.",
+      "tags": [
+        "transcript",
+        "scheduling",
+        "internal"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-339",
+      "verified": true,
+      "audience": "internal"
     }
   ],
   "chains": {
@@ -22365,6 +22385,28 @@
         "spawned": [],
         "chain_id": "chain-338",
         "verified": true
+      }
+    ],
+    "chain-339": [
+      {
+        "id": "ev-2999-11-205",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-24T00:16:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "transcript",
+        "title": "Scheduling Clarification",
+        "body": "DISPATCH: In-Space Power confirms the 2999.11 freeze-window notice is scheduled for 04:00, unless Record prefers the phrase \"scheduled at 04:00.\"\nRECORD: The phrase is not the issue. Use \"at 04:00\"; \"for\" implies the notice may arrive with the hour.\nDISPATCH: Accepted. No public business is decided by this distinction, which is why it has occupied the morning.",
+        "tags": [
+          "transcript",
+          "scheduling",
+          "internal"
+        ],
+        "caused_by": null,
+        "spawned": [],
+        "chain_id": "chain-339",
+        "verified": true,
+        "audience": "internal"
       }
     ]
   }
