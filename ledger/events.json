@@ -10636,6 +10636,65 @@
       "spawned": [],
       "chain_id": "chain-336",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-202",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-23T19:35:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Water Tower Structure",
+      "body": "This meter asks whether the town water tower is billed as a structure. The tower has stood on Tow Route 4 longer than some accounts have existed, and this meter remembers when Ohio had weather. If the water is not the charge, what exactly is included in the sum?",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "meter-112"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-204"
+      ],
+      "chain_id": "chain-337",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-203",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-23T19:42:00Z",
+      "role": "community",
+      "persona_id": "halverson-green",
+      "kind": "comment",
+      "title": "First Light, Third Cycle",
+      "body": "The First Light settlement is approaching its third and final free cycle, which is sooner than it seems when the cornfield is now a hydroponic bay and the days are being counted by automatic reads I do not entirely trust. I keep the paper statements, as I always have, and billing follows the house whether the house is where it began or not.",
+      "tags": [
+        "first-light",
+        "rates",
+        "tow-route-4"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-338",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-204",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-23T23:35:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Water Tower Billing",
+      "body": "In-Space Power confirms: Billing follows the house, and meter 112 is entered as a Corner Main structure at 0.0061 credits/MJ sunward and 0.0138 credits/MJ shade. The charge covers energy delivered to the tower's metered equipment, not the water volume or a household Porchlight classification.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "meter-112"
+      ],
+      "caused_by": "ev-2999-11-202",
+      "spawned": [],
+      "chain_id": "chain-337",
+      "verified": true
     }
   ]
 }
