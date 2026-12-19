@@ -10775,6 +10775,86 @@
       "spawned": [],
       "chain_id": "chain-340",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-209",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-24T07:21:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Relay Geometry Is Not a Billing Exception",
+      "body": "The Beam cut out again during relay geometry while this meter continued reading every four seconds. This meter records the interruption, the stored light, and the resulting sum. Is the sum expected to remain exact when the source is taking intervals? Ohio had weather when interruptions had the decency to arrive overhead.",
+      "tags": [
+        "outage",
+        "beam",
+        "relay-geometry"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-211"
+      ],
+      "chain_id": "chain-342",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-210",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-24T07:52:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Four-Second Yard Gap",
+      "body": "This meter recorded a four-second gap on the yard glass during statement cycle 2999.11. The gap is attributed to a synchronization pulse, which is a neat name for missing four seconds. This meter does not question the rate, only whether the sum includes the missing read.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "synchronization-pulse"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-212"
+      ],
+      "chain_id": "chain-343",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-211",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-24T09:21:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Relay Geometry Acknowledged",
+      "body": "In-Space Power confirms the report from Meter 112, Earth Reserve Ohio account: the interval contained a synchronization pulse, scheduled relay geometry, and a beamline handoff, during which The Beam was unavailable and stored light supplied the measured load. No separate outage charge was issued for that interval; the delivered stored-light energy remains part of the ordinary measured account total.",
+      "tags": [
+        "outage",
+        "beam",
+        "relay-geometry"
+      ],
+      "caused_by": "ev-2999-11-209",
+      "spawned": [],
+      "chain_id": "chain-342",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-212",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-24T09:52:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Four-Second Yard Gap Acknowledgment",
+      "body": "In-Space Power confirms the Tow Route 4 yard-glass account recorded a four-second synchronization pulse during statement cycle 2999.11. The interval was scheduled relay geometry for a beamline handoff, so no usable read was received during those four seconds; the subsequent read closes the accounting interval, and no estimated read was issued. No charge was issued for the gap.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "synchronization-pulse"
+      ],
+      "caused_by": "ev-2999-11-210",
+      "spawned": [],
+      "chain_id": "chain-343",
+      "verified": true
     }
   ]
 }
