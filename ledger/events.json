@@ -10855,6 +10855,26 @@
       "spawned": [],
       "chain_id": "chain-343",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-213",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-24T10:20:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "memo",
+      "title": "Belt Balance Position",
+      "body": "In-Space Power confirms the Belt balance remains unpaid since 2087, and the ledger remains exact despite the interval. House position: billing follows the house, payment route ISP-2041 remains available, and no settlement language may imply that age converts a balance into a credit. Under no circumstances concede in public that [REDACTED] or that the Belt has been granted an exception; refer all further inquiries to Settlement.",
+      "tags": [
+        "settlement",
+        "belt",
+        "internal-ledger"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-344",
+      "verified": true,
+      "audience": "internal"
     }
   ]
 }
