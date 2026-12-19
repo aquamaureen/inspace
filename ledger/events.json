@@ -10875,6 +10875,67 @@
       "chain_id": "chain-344",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-214",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-24T11:50:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "complaint",
+      "title": "Yard Glass Missed Four Seconds",
+      "body": "The yard glass in the Sheb lost one read for four seconds, which the notice desk says was a synchronization pulse and not an outage, though that distinction is mostly useful to people writing notices. Please restore the read and explain why central billing needs a pulse to find a town that has been here since 2041. The water tower made it, so the meter can manage the trip.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "metering",
+        "synchronization"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-216"
+      ],
+      "chain_id": "chain-345",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-215",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-24T12:37:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "comment",
+      "title": "First Light, Last Free Cycle",
+      "body": "First Light settlement on the tow is coming up on its third and final free cycle. After that, rates apply, which is how a meter tells you the honeymoon is over. Keep your panels clear of beam-shadow from the towed structures and keep ISP-UND-7781 readable. I can tow a hull, I cannot tow a bad account.",
+      "tags": [
+        "first-light",
+        "rates",
+        "tow-route"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-346",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-216",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-24T17:50:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Sheb Yard Glass Read Restored",
+      "body": "In-Space Power confirms the Sheb yard glass account missed one four-second read during a synchronization pulse caused by scheduled relay geometry and a beamline handoff. The read has been restored from the meter record, and no charge was issued for that interval.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "metering",
+        "synchronization"
+      ],
+      "caused_by": "ev-2999-11-214",
+      "spawned": [],
+      "chain_id": "chain-345",
+      "verified": true
     }
   ]
 }
