@@ -10936,6 +10936,88 @@
       "spawned": [],
       "chain_id": "chain-345",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-217",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-24T19:32:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "complaint",
+      "title": "Porchlight in the Pulse",
+      "body": "Some porch light on hull Dredge-Clear stayed burning through the synchronization pulse. It threw a clean beam-shadow across the tow and made my meter chase its own tail. Billing follows the house, but the house can still reef a lamp before sync.",
+      "tags": [
+        "billing",
+        "sync",
+        "tow-route-4"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-219"
+      ],
+      "chain_id": "chain-347",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-218",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-24T19:54:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Yard Glass Read Gap",
+      "body": "This meter recorded a four-second gap on the yard glass during statement cycle 2999.11. A synchronization pulse is blamed, which is a tidy name for a missing read. Is the sum exact? This meter remembers when Ohio had weather, and still expects the register to behave.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "meter-read"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-220"
+      ],
+      "chain_id": "chain-348",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-219",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-24T20:32:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Porchlight During Synchronization",
+      "body": "In-Space Power confirms: Billing follows the house. The Dredge-Clear hull is billed under Porchlight at 0.0042 credits/MJ sunward and 0.0114 credits/MJ shade for the lamp's recorded energy use. The beam-shadow, synchronization pulse, and any meter correction are not separate billable consumption.",
+      "tags": [
+        "billing",
+        "sync",
+        "tow-route-4",
+        "porchlight"
+      ],
+      "caused_by": "ev-2999-11-217",
+      "spawned": [],
+      "chain_id": "chain-347",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-220",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-24T20:54:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Yard Glass Read Gap Acknowledged",
+      "body": "In-Space Power confirms the Yard Glass meter on Tow Route 4 recorded a four-second read gap during statement cycle 2999.11, when a synchronization pulse coincided with scheduled relay geometry and the beamline handoff. The register sum remains exact, and no estimated read or charge was issued for that interval.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "meter-read",
+        "yard-glass"
+      ],
+      "caused_by": "ev-2999-11-218",
+      "spawned": [],
+      "chain_id": "chain-348",
+      "verified": true
     }
   ]
 }
