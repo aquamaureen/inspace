@@ -554,3 +554,24 @@ To https://github.com/aquamaureen/inspace.git
 [catchup] service: 0 catch-up pass(es), 1 total
 [catchup] pass 1/1 at 2026-12-20T00:23:01Z
 Built /home/teamops/projects/inspacepower/output with 543 events, 7 personas.
+[main abae630] 2999.11 service: 2 community, 2 staff; chains chain-347..chain-348
+ 5 files changed, 272 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   e2a6fe8..abae630  main -> main
+== service pass 2999.11 ==
+ community noise (tug-captain-mako, complaint)...
+  + ev-2999-11-217 [complaint] tug-captain-mako: Porchlight in the Pulse
+ community noise (meter-112, complaint)...
+  + ev-2999-11-218 [complaint] meter-112: Yard Glass Read Gap
+ spawn rule billing-answer -> ops-central acknowledgment...
+  + ev-2999-11-219 [acknowledgment] ops-central: Porchlight During Synchronization
+ spawn rule outage-ack -> ops-central acknowledgment...
+  + ev-2999-11-220 [acknowledgment] ops-central: Yard Glass Read Gap Acknowledged
+ 4 events: 2 community, 2 staff; chains chain-347..chain-348
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.11
+ committed and pushed
+ kiosk synced
+[catchup] internal: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2026-12-20T05:41:01Z
+Built /home/teamops/projects/inspacepower/output with 544 events, 7 personas.
