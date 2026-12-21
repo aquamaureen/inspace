@@ -11156,6 +11156,26 @@
       "spawned": [],
       "chain_id": "chain-353",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-228",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-25T09:10:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "log",
+      "title": "Read Watch, No Event",
+      "body": "2999.11.21T04:00:00Z METER 000000112 READ OK.\n2999.11.21T04:00:04Z METER 214116882 READ OK.\n2999.11.21T04:00:08Z METER 000000112 READ OK.\nSummary: 214,116,882 active meters read at four-second intervals, no anomalies detected, as expected.",
+      "tags": [
+        "reads",
+        "logs",
+        "internal"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-354",
+      "verified": true,
+      "audience": "internal"
     }
   ]
 }
