@@ -11256,6 +11256,66 @@
       "spawned": [],
       "chain_id": "chain-356",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-233",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-25T17:11:00Z",
+      "role": "community",
+      "persona_id": "europa-grid",
+      "kind": "comment",
+      "title": "Before the Cornfields",
+      "body": "Cycle 2999.11, second 1. We can provide read records from before the cornfields once the historian identifies which cornfields; our records begin with In-Space Power's 2041 founding, and estimated reads issued since founding remain 0. Europa pays its own bill, as usual.",
+      "tags": [
+        "history",
+        "meters",
+        "records"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-357",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-234",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-25T17:39:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "complaint",
+      "title": "Underway Rate, Overhead Shade",
+      "body": "The Sheb spent three reads docked in somebody else's shadow, and the tug still billed us the flat Underway rate. If billing follows the house, it ought to notice whose shadow the house is under. We will await the official answer, once it arrives from wherever notices go to become late.",
+      "tags": [
+        "rate-dispute",
+        "tug",
+        "underway"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-235"
+      ],
+      "chain_id": "chain-358",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-235",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-25T18:39:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Underway Rate Clarification",
+      "body": "In-Space Power confirms the Sheb was billed correctly: Underway is flat at 0.0088 credits/MJ, and Billing follows the house. Porchlight is 0.0042 sunward and 0.0114 shade, while Corner Main is 0.0061 sunward and 0.0138 shade. First Light reads are not billed for the first 3 cycles; a tug in somebody else's shadow does not become Porchlight.",
+      "tags": [
+        "rate-dispute",
+        "tug",
+        "underway",
+        "tariff"
+      ],
+      "caused_by": "ev-2999-11-234",
+      "spawned": [],
+      "chain_id": "chain-358",
+      "verified": true
     }
   ]
 }
