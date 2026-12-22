@@ -11336,6 +11336,66 @@
       "chain_id": "chain-359",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-237",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-25T19:57:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "The dark stretch is unassigned",
+      "body": "A missed Tow Route 4 interchange left a dark stretch between the houses and the next relay. This meter has read every 4 seconds since 2091, and did not record service there. This meter asks which account receives the sum for that dark stretch when billing follows the house. Ohio had weather when the route was shorter.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "underway"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-239"
+      ],
+      "chain_id": "chain-360",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-238",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-25T20:32:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "comment",
+      "title": "The meter count question",
+      "body": "The Sheb has 214,116,882 active meters this statement cycle. I have asked whether that number ever goes down, because a town can lose a porch, a shed, or a whole house and central billing still says everything is proceeding normally. The answer may arrive after the usual notice lag, but we will keep watching the count and the water tower, which made it.",
+      "tags": [
+        "meters",
+        "comment",
+        "central-billing",
+        "tow-route-4"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-361",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-239",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-25T22:57:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Tow Route 4 interval acknowledged",
+      "body": "In-Space Power confirms the dark stretch at the Tow Route 4 interchange occurred during a synchronization pulse, when scheduled relay geometry placed the beamline handoff between the houses and the next relay. The account remained attached to the house under Billing follows the house, and no charge was issued for that unserved interval.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "underway"
+      ],
+      "caused_by": "ev-2999-11-237",
+      "spawned": [],
+      "chain_id": "chain-360",
+      "verified": true
     }
   ]
 }
