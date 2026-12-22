@@ -11316,6 +11316,26 @@
       "spawned": [],
       "chain_id": "chain-358",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-236",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-25T18:43:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "memo",
+      "title": "Shift Handoff: Shade Ledger",
+      "body": "In-Space Power confirms the shade-side reconciliation remains within tolerance across active meters; the variance at [REDACTED: house figure] is administrative, not physical. Reads continue every 4 seconds, and no estimated reads have been issued since founding. Route payment exceptions through ISP-2041 under Billing follows the house.",
+      "tags": [
+        "handoff",
+        "shift",
+        "internal"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-359",
+      "verified": true,
+      "audience": "internal"
     }
   ]
 }
