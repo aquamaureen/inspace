@@ -2,7 +2,7 @@
   "meta": {
     "project": "inspacepower.com",
     "cycle": "2999.11",
-    "updated": "2999-11-26T05:04:00Z"
+    "updated": "2999-11-26T11:26:00Z"
   },
   "personas": [
     {
@@ -11772,6 +11772,67 @@
       "chain_id": "chain-364",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-244",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-26T06:26:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "complaint",
+      "title": "Beam Out, Meter On",
+      "body": "The Beam went dark at relay geometry on Tow Route 4, and ISP-UND-7781 kept reading every four seconds like a good little bilge pump. The tow had beam-shadow from the hauled structures, which is a fine excuse for shade and a poor one for an outage. Billing follows the house, apparently even when the house is sailing blind.",
+      "tags": [
+        "outage",
+        "beam",
+        "tow-route",
+        "relay-geometry"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-246"
+      ],
+      "chain_id": "chain-365",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-245",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-26T07:00:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "comment",
+      "title": "First Light, Read Clearly",
+      "body": "First Light is for new settlements. The meter still reads every four seconds, but the first three cycles are read and not billed, even when your hull is sitting in beam-shadow behind a town's water tower. After that, billing follows the house, so keep the tow tidy.",
+      "tags": [
+        "first-light",
+        "rates",
+        "tow-route"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-366",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-246",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-26T11:26:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Tow Route 4 Beamline Handoff",
+      "body": "In-Space Power confirms the report for meter ISP-UND-7781 at relay geometry on Tow Route 4. The meter continued its four-second reads during the synchronization pulse and scheduled relay geometry while the beamline handed off around the hauled structures, producing a temporary beam-shadow and no delivered Beam energy. No charge was issued for that interval; the meter was working, which is distinct from the beam doing so.",
+      "tags": [
+        "outage",
+        "beam",
+        "tow-route",
+        "relay-geometry"
+      ],
+      "caused_by": "ev-2999-11-244",
+      "spawned": [],
+      "chain_id": "chain-365",
+      "verified": true
     }
   ],
   "chains": {
@@ -23977,6 +24038,71 @@
         "chain_id": "chain-364",
         "verified": true,
         "audience": "internal"
+      }
+    ],
+    "chain-365": [
+      {
+        "id": "ev-2999-11-244",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-26T06:26:00Z",
+        "role": "community",
+        "persona_id": "tug-captain-mako",
+        "kind": "complaint",
+        "title": "Beam Out, Meter On",
+        "body": "The Beam went dark at relay geometry on Tow Route 4, and ISP-UND-7781 kept reading every four seconds like a good little bilge pump. The tow had beam-shadow from the hauled structures, which is a fine excuse for shade and a poor one for an outage. Billing follows the house, apparently even when the house is sailing blind.",
+        "tags": [
+          "outage",
+          "beam",
+          "tow-route",
+          "relay-geometry"
+        ],
+        "caused_by": null,
+        "spawned": [
+          "ev-2999-11-246"
+        ],
+        "chain_id": "chain-365",
+        "verified": true
+      },
+      {
+        "id": "ev-2999-11-246",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-26T11:26:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "acknowledgment",
+        "title": "Tow Route 4 Beamline Handoff",
+        "body": "In-Space Power confirms the report for meter ISP-UND-7781 at relay geometry on Tow Route 4. The meter continued its four-second reads during the synchronization pulse and scheduled relay geometry while the beamline handed off around the hauled structures, producing a temporary beam-shadow and no delivered Beam energy. No charge was issued for that interval; the meter was working, which is distinct from the beam doing so.",
+        "tags": [
+          "outage",
+          "beam",
+          "tow-route",
+          "relay-geometry"
+        ],
+        "caused_by": "ev-2999-11-244",
+        "spawned": [],
+        "chain_id": "chain-365",
+        "verified": true
+      }
+    ],
+    "chain-366": [
+      {
+        "id": "ev-2999-11-245",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-26T07:00:00Z",
+        "role": "community",
+        "persona_id": "tug-captain-mako",
+        "kind": "comment",
+        "title": "First Light, Read Clearly",
+        "body": "First Light is for new settlements. The meter still reads every four seconds, but the first three cycles are read and not billed, even when your hull is sitting in beam-shadow behind a town's water tower. After that, billing follows the house, so keep the tow tidy.",
+        "tags": [
+          "first-light",
+          "rates",
+          "tow-route"
+        ],
+        "caused_by": null,
+        "spawned": [],
+        "chain_id": "chain-366",
+        "verified": true
       }
     ]
   }

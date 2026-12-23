@@ -736,3 +736,18 @@ To https://github.com/aquamaureen/inspace.git
 [catchup] internal: 0 catch-up pass(es), 1 total
 [catchup] pass 1/1 at 2026-12-23T05:41:01Z
 Built /home/teamops/projects/inspacepower/output with 566 events, 7 personas.
+[main 6460a51] 2999.11 internal: 1 staff; chains chain-364..chain-364
+ 5 files changed, 84 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   ceadb00..6460a51  main -> main
+== internal pass 2999.11 ==
+ internal (transcript, ops-central)...
+  + ev-2999-11-243 [transcript] ops-central: Freeze Window Wording
+ 1 events: 1 staff; chains chain-364..chain-364
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.11
+ committed and pushed
+ kiosk synced
+[catchup] service: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2026-12-23T12:23:02Z
+Built /home/teamops/projects/inspacepower/output with 569 events, 7 personas.
