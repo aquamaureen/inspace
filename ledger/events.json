@@ -11455,6 +11455,26 @@
       "spawned": [],
       "chain_id": "chain-362",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-243",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-26T05:04:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "transcript",
+      "title": "Freeze Window Wording",
+      "body": "DISPATCH: In-Space Power confirms the 2999.11 freeze-window wording is scheduled for release at 04:00, unless the Record objects to the word \"scheduled\".\nTHE RECORD: I object to the word \"scheduled\". It implies the window has agreed to occur.\nDISPATCH: Noted. The wording will read \"held for release at 04:00,\" and the matter remains internal, where it has demonstrated reliable continuity.",
+      "tags": [
+        "transcript",
+        "internal-traffic",
+        "scheduling"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-364",
+      "verified": true,
+      "audience": "internal"
     }
   ]
 }
