@@ -11637,6 +11637,65 @@
       "chain_id": "chain-369",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-252",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-26T20:24:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "comment",
+      "title": "Meter Count Holds Fast",
+      "body": "214,116,882 active meters, and somebody keeps insisting that is a count, not a tide mark. Does it ever go down? I have hauled dead hulls through beam-shadow from towed structures, and the number has not budged. If one finally drops off, tell the bridge before the next billing cycle.",
+      "tags": [
+        "meters",
+        "comment",
+        "tow-route"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-370",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-253",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-26T20:53:00Z",
+      "role": "community",
+      "persona_id": "halverson-green",
+      "kind": "complaint",
+      "title": "Shadow Rate on Tow Route 4",
+      "body": "I object to paying the shade Porchlight rate of 0.0114 credits per MJ while our town sits in the shadow of the town ahead of us, which seems a poor way to price sunlight. The cornfield that became a hydroponic bay was at least honest about being covered over, and I still distrust an automatic read every four seconds enough to keep the paper statement. Please have a person look at it before the Joint Settlement Authority Ceres receives another complaint from meter ISP-TR4-HG-044.",
+      "tags": [
+        "rate-dispute",
+        "shade",
+        "tow-route-4"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-254"
+      ],
+      "chain_id": "chain-371",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-254",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-27T00:53:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Tow Route 4 Shade Rate",
+      "body": "In-Space Power confirms the shade Porchlight rate is 0.0114 credits per MJ, while the sunward Porchlight rate is 0.0042 credits per MJ. Corner Main is 0.0061 sunward and 0.0138 shade, Underway is flat at 0.0088, and First Light reads are not billed for the first 3 cycles. Billing follows the house, and a meter review can confirm the service classification without changing the applicable tariff.",
+      "tags": [
+        "rate-dispute",
+        "shade",
+        "tow-route-4"
+      ],
+      "caused_by": "ev-2999-11-253",
+      "spawned": [],
+      "chain_id": "chain-371",
+      "verified": true
     }
   ]
 }
