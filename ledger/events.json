@@ -11616,6 +11616,27 @@
       "spawned": [],
       "chain_id": "chain-367",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-251",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-26T19:15:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "memo",
+      "title": "Shift Handoff: Read Discipline",
+      "body": "In-Space Power confirms the 214,116,882-meter read cycle remains live at four-second intervals; no estimates are authorized, including for [REDACTED: house figure]. Billing follows the house, and First Light accounts remain read not billed for their first three cycles. Route exceptions through ISP-2041 before handoff. Do not send this to the kiosk.",
+      "tags": [
+        "handoff",
+        "shift",
+        "operations",
+        "internal"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-369",
+      "verified": true,
+      "audience": "internal"
     }
   ]
 }
