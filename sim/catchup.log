@@ -846,3 +846,18 @@ To https://github.com/aquamaureen/inspace.git
 [catchup] internal: 0 catch-up pass(es), 1 total
 [catchup] pass 1/1 at 2026-12-25T05:41:01Z
 Built /home/teamops/projects/inspacepower/output with 582 events, 7 personas.
+[main c9345b1] 2999.11 internal: 1 staff; chains chain-374..chain-374
+ 5 files changed, 89 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   192fc1c..c9345b1  main -> main
+== internal pass 2999.11 ==
+ internal (memo, ops-central)...
+  + ev-2999-11-259 [memo] ops-central: Shift Handoff, House Meter Review
+ 1 events: 1 staff; chains chain-374..chain-374
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.11
+ committed and pushed
+ kiosk synced
+[catchup] service: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2026-12-25T12:23:01Z
+Built /home/teamops/projects/inspacepower/output with 585 events, 7 personas.
