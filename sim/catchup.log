@@ -880,3 +880,22 @@ To https://github.com/aquamaureen/inspace.git
 [catchup] service: 0 catch-up pass(es), 1 total
 [catchup] pass 1/1 at 2026-12-26T00:23:01Z
 Built /home/teamops/projects/inspacepower/output with 588 events, 7 personas.
+[main d3d991b] 2999.11 service: 2 community, 1 staff; chains chain-377..chain-378
+ 5 files changed, 206 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   66b8c7b..d3d991b  main -> main
+== service pass 2999.11 ==
+ community noise (tug-captain-mako, comment)...
+  + ev-2999-11-263 [comment] tug-captain-mako: Do Meters Ever Go Down
+ community noise (new-sheboygan-clerk, complaint)...
+  + ev-2999-11-264 [complaint] new-sheboygan-clerk: Water Tower Billing
+ spawn rule billing-answer -> ops-central acknowledgment...
+  + ev-2999-11-265 [acknowledgment] ops-central: Water Tower Billing
+ 3 events: 2 community, 1 staff; chains chain-377..chain-378
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.11
+ committed and pushed
+ kiosk synced
+[catchup] internal: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2026-12-26T05:41:01Z
+Built /home/teamops/projects/inspacepower/output with 589 events, 7 personas.
