@@ -2,7 +2,7 @@
   "meta": {
     "project": "inspacepower.com",
     "cycle": "2999.11",
-    "updated": "2999-11-27T20:06:00Z"
+    "updated": "2999-11-28T03:22:00Z"
   },
   "personas": [
     {
@@ -12233,6 +12233,86 @@
       "chain_id": "chain-379",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-267",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-27T21:33:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "complaint",
+      "title": "Beam Went Quiet, Meter Did Not",
+      "body": "The Beam cut out again in relay geometry over Tow Route 4, leaving Dredge-Clear in beam-shadow while ISP-UND-7781 kept reading every four seconds. Fine by the meter, I suppose. It has more discipline than the beam. Put the light back on the route and let the hulls steer by something other than a dark wake.",
+      "tags": [
+        "outage",
+        "beam",
+        "tow-route-4"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-269"
+      ],
+      "chain_id": "chain-380",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-268",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-27T22:22:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Water Tower Structure",
+      "body": "This meter asks whether the town water tower is billed as a structure under the Corner Main account. Billing follows the house, but this tower has no porch and no opinion on shade. Please confirm the sum for Tow Route 4, since this meter has recorded every read since 2091 and remembers when Ohio had weather.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "meter-112"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-270"
+      ],
+      "chain_id": "chain-381",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-269",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-28T00:33:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Tow Route 4 Beam Interval",
+      "body": "In-Space Power confirms the report from Dredge-Clear concerning account ISP-UND-7781, whose meter continued its four-second reads during the beam-shadow interval. The synchronization pulse held the scheduled relay geometry while the beamline handoff completed, which is the usual way for a route to become briefly less illuminated than its operators prefer. No charge was issued for that interval.",
+      "tags": [
+        "outage",
+        "beam",
+        "tow-route-4"
+      ],
+      "caused_by": "ev-2999-11-267",
+      "spawned": [],
+      "chain_id": "chain-380",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-270",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-28T03:22:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Water Tower Billing",
+      "body": "In-Space Power confirms the Meter 112 water tower is billed as a structure under the Corner Main account. Billing follows the house: measured electrical consumption is charged at 0.0061 credits/MJ sunward or 0.0138 credits/MJ shade. Water volume and the absence of a porch are not billed.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "meter-112"
+      ],
+      "caused_by": "ev-2999-11-268",
+      "spawned": [],
+      "chain_id": "chain-381",
+      "verified": true
     }
   ],
   "chains": {
@@ -24929,6 +25009,90 @@
         "chain_id": "chain-379",
         "verified": true,
         "audience": "internal"
+      }
+    ],
+    "chain-380": [
+      {
+        "id": "ev-2999-11-267",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-27T21:33:00Z",
+        "role": "community",
+        "persona_id": "tug-captain-mako",
+        "kind": "complaint",
+        "title": "Beam Went Quiet, Meter Did Not",
+        "body": "The Beam cut out again in relay geometry over Tow Route 4, leaving Dredge-Clear in beam-shadow while ISP-UND-7781 kept reading every four seconds. Fine by the meter, I suppose. It has more discipline than the beam. Put the light back on the route and let the hulls steer by something other than a dark wake.",
+        "tags": [
+          "outage",
+          "beam",
+          "tow-route-4"
+        ],
+        "caused_by": null,
+        "spawned": [
+          "ev-2999-11-269"
+        ],
+        "chain_id": "chain-380",
+        "verified": true
+      },
+      {
+        "id": "ev-2999-11-269",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-28T00:33:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "acknowledgment",
+        "title": "Tow Route 4 Beam Interval",
+        "body": "In-Space Power confirms the report from Dredge-Clear concerning account ISP-UND-7781, whose meter continued its four-second reads during the beam-shadow interval. The synchronization pulse held the scheduled relay geometry while the beamline handoff completed, which is the usual way for a route to become briefly less illuminated than its operators prefer. No charge was issued for that interval.",
+        "tags": [
+          "outage",
+          "beam",
+          "tow-route-4"
+        ],
+        "caused_by": "ev-2999-11-267",
+        "spawned": [],
+        "chain_id": "chain-380",
+        "verified": true
+      }
+    ],
+    "chain-381": [
+      {
+        "id": "ev-2999-11-268",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-27T22:22:00Z",
+        "role": "community",
+        "persona_id": "meter-112",
+        "kind": "complaint",
+        "title": "Water Tower Structure",
+        "body": "This meter asks whether the town water tower is billed as a structure under the Corner Main account. Billing follows the house, but this tower has no porch and no opinion on shade. Please confirm the sum for Tow Route 4, since this meter has recorded every read since 2091 and remembers when Ohio had weather.",
+        "tags": [
+          "billing",
+          "tow-route-4",
+          "meter-112"
+        ],
+        "caused_by": null,
+        "spawned": [
+          "ev-2999-11-270"
+        ],
+        "chain_id": "chain-381",
+        "verified": true
+      },
+      {
+        "id": "ev-2999-11-270",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-28T03:22:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "acknowledgment",
+        "title": "Water Tower Billing",
+        "body": "In-Space Power confirms the Meter 112 water tower is billed as a structure under the Corner Main account. Billing follows the house: measured electrical consumption is charged at 0.0061 credits/MJ sunward or 0.0138 credits/MJ shade. Water volume and the absence of a porch are not billed.",
+        "tags": [
+          "billing",
+          "tow-route-4",
+          "meter-112"
+        ],
+        "caused_by": "ev-2999-11-268",
+        "spawned": [],
+        "chain_id": "chain-381",
+        "verified": true
       }
     ]
   }
