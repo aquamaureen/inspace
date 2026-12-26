@@ -2,7 +2,7 @@
   "meta": {
     "project": "inspacepower.com",
     "cycle": "2999.11",
-    "updated": "2999-11-27T13:52:00Z"
+    "updated": "2999-11-27T19:56:00Z"
   },
   "personas": [
     {
@@ -12152,6 +12152,66 @@
       "caused_by": "ev-2999-11-260",
       "spawned": [],
       "chain_id": "chain-375",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-263",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-27T15:19:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "comment",
+      "title": "Do Meters Ever Go Down",
+      "body": "We are carrying 214,116,882 active meters this cycle. Does that number ever go down, or do more hulls keep getting bolted to the tow? Hard to tell through the beam-shadow, but the route keeps pulling.",
+      "tags": [
+        "meters",
+        "comment",
+        "active-count",
+        "tow-route"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-377",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-264",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-27T15:56:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "complaint",
+      "title": "Water Tower Billing",
+      "body": "The Sheb's water tower made the tow, which is more than I can say for some official notices, still arriving after the relevant billing questions. Under \"billing follows the house,\" are we being charged for the tower as a structure, or is central billing waiting for it to acquire a porch? Please advise before the next notice arrives by way of historical record.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "water-tower"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-265"
+      ],
+      "chain_id": "chain-378",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-265",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-27T19:56:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Water Tower Billing",
+      "body": "In-Space Power confirms: “Billing follows the house,” and the Sheb’s water tower is billed as its own metered structure under the Corner Main account, at 0.0061 credits/MJ sunward and 0.0138 credits/MJ shade. The tower’s water volume and any household Porchlight classification are not billed by In-Space Power. Completing the tow does not alter the account.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "water-tower"
+      ],
+      "caused_by": "ev-2999-11-264",
+      "spawned": [],
+      "chain_id": "chain-378",
       "verified": true
     }
   ],
@@ -24762,6 +24822,70 @@
         "caused_by": null,
         "spawned": [],
         "chain_id": "chain-376",
+        "verified": true
+      }
+    ],
+    "chain-377": [
+      {
+        "id": "ev-2999-11-263",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-27T15:19:00Z",
+        "role": "community",
+        "persona_id": "tug-captain-mako",
+        "kind": "comment",
+        "title": "Do Meters Ever Go Down",
+        "body": "We are carrying 214,116,882 active meters this cycle. Does that number ever go down, or do more hulls keep getting bolted to the tow? Hard to tell through the beam-shadow, but the route keeps pulling.",
+        "tags": [
+          "meters",
+          "comment",
+          "active-count",
+          "tow-route"
+        ],
+        "caused_by": null,
+        "spawned": [],
+        "chain_id": "chain-377",
+        "verified": true
+      }
+    ],
+    "chain-378": [
+      {
+        "id": "ev-2999-11-264",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-27T15:56:00Z",
+        "role": "community",
+        "persona_id": "new-sheboygan-clerk",
+        "kind": "complaint",
+        "title": "Water Tower Billing",
+        "body": "The Sheb's water tower made the tow, which is more than I can say for some official notices, still arriving after the relevant billing questions. Under \"billing follows the house,\" are we being charged for the tower as a structure, or is central billing waiting for it to acquire a porch? Please advise before the next notice arrives by way of historical record.",
+        "tags": [
+          "billing",
+          "tow-route-4",
+          "water-tower"
+        ],
+        "caused_by": null,
+        "spawned": [
+          "ev-2999-11-265"
+        ],
+        "chain_id": "chain-378",
+        "verified": true
+      },
+      {
+        "id": "ev-2999-11-265",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-27T19:56:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "acknowledgment",
+        "title": "Water Tower Billing",
+        "body": "In-Space Power confirms: “Billing follows the house,” and the Sheb’s water tower is billed as its own metered structure under the Corner Main account, at 0.0061 credits/MJ sunward and 0.0138 credits/MJ shade. The tower’s water volume and any household Porchlight classification are not billed by In-Space Power. Completing the tow does not alter the account.",
+        "tags": [
+          "billing",
+          "tow-route-4",
+          "water-tower"
+        ],
+        "caused_by": "ev-2999-11-264",
+        "spawned": [],
+        "chain_id": "chain-378",
         "verified": true
       }
     ]
