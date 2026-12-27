@@ -12016,6 +12016,65 @@
       "spawned": [],
       "chain_id": "chain-381",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-271",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-28T04:30:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "comment",
+      "title": "Records Before the Corn",
+      "body": "A historian is asking the Sheb for meter reads from before the cornfields, which is a reasonable request if you enjoy waiting on official notices. The records are read every four seconds, and the answer remains the same as it has since 2041: estimated reads issued, zero. We will ask the archive, once the lag finishes carrying the question to Ceres.",
+      "tags": [
+        "history",
+        "meters",
+        "new-sheboygan"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-382",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-272",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-28T04:59:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "complaint",
+      "title": "Missed Interchange, Unassigned Dark",
+      "body": "The Sheb missed the Tow Route 4 interchange again, and the official notice arrived after the dark stretch had already become a local landmark. I would like to know who pays for lights that are not there, since billing follows the house and this part of the route has no house to follow. Central billing can take its time answering, but the water tower made the tow and is getting tired of standing there in the dark.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "underway"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-273"
+      ],
+      "chain_id": "chain-383",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-273",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-28T05:59:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Tow Route 4 Interchange Acknowledgment",
+      "body": "In-Space Power confirms the report for the Sheb at the Tow Route 4 interchange, logged to the Underway account. The dark interval resulted from a synchronization pulse arriving during scheduled relay geometry and the beamline handoff; the water tower remains a separate Corner Main meter. No charge was issued for the interval.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "underway"
+      ],
+      "caused_by": "ev-2999-11-272",
+      "spawned": [],
+      "chain_id": "chain-383",
+      "verified": true
     }
   ]
 }
