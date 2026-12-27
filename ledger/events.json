@@ -12095,6 +12095,44 @@
       "chain_id": "chain-384",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-275",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-28T08:15:00Z",
+      "role": "community",
+      "persona_id": "europa-grid",
+      "kind": "complaint",
+      "title": "Stored Light, Sunward Rate",
+      "body": "We request a ruling for statement cycle 2999.11, second 4: does stored light count as sunlight when we request the sunward rate? Our meters read every 4 seconds, and our accounting remains exact. Europa pays its own bill through ISP-2041. Billing follows the house, including the light in it.",
+      "tags": [
+        "rate-dispute",
+        "stored-light",
+        "billing-principle"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-385",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-276",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-28T08:59:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "comment",
+      "title": "Flywheel Audit Underway",
+      "body": "The regulator is auditing the mass-battery flywheel depots, which is sensible if anyone has found a way to count stored light without making every hull wait. Tow Route 4 will keep moving while the Joint Settlement Authority Ceres checks the figures, though the depot structures are throwing a respectable beam-shadow across my tow. If the numbers hold, stored-light remains 9% of the mix, and the route remains afloat.",
+      "tags": [
+        "regulator",
+        "stored-light",
+        "tow-route-4"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-386",
+      "verified": true
     }
   ]
 }

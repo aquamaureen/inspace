@@ -954,3 +954,20 @@ To https://github.com/aquamaureen/inspace.git
 [catchup] internal: 0 catch-up pass(es), 1 total
 [catchup] pass 1/1 at 2026-12-27T05:41:01Z
 Built /home/teamops/projects/inspacepower/output with 597 events, 7 personas.
+[main 0ff76ff] 2999.11 internal: 1 staff; chains chain-384..chain-384
+ 5 files changed, 84 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   4427909..0ff76ff  main -> main
+== internal pass 2999.11 ==
+ internal (misdirected, ops-central)...
+  + ev-2999-11-274 [misdirected] ops-central: Yard Glass Reminder
+ 1 events: 1 staff; chains chain-384..chain-384
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.11
+ committed and pushed
+ kiosk synced
+[catchup] service: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2026-12-27T12:23:01Z
+  [!] draft rejected (claims Europa is behind on payments), retrying once
+  [!] draft rejected again (claims Europa is behind on payments), dropping event
+Built /home/teamops/projects/inspacepower/output with 599 events, 7 personas.
