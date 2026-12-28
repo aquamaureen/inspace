@@ -12133,6 +12133,65 @@
       "spawned": [],
       "chain_id": "chain-386",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-277",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-28T10:46:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Shadowed Sum",
+      "body": "This meter does not question the shade rate. This meter questions the sum when one town sits in the shadow of another town on Tow Route 4, while billing follows the house and Ohio has not had weather for some time. Please review the shade charge for this cycle.",
+      "tags": [
+        "rate-dispute",
+        "shade",
+        "tow-route-4"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-279"
+      ],
+      "chain_id": "chain-387",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-278",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-28T11:16:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "comment",
+      "title": "Belt Balance",
+      "body": "This meter has recorded the Belt households balance unpaid since 2087. Billing follows the house, including houses in the Belt. This meter questions the sum: is this balance intended to carry into cycle 2999.11? Payment route ISP-2041 remains available.",
+      "tags": [
+        "billing",
+        "belt",
+        "arrears"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-388",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-279",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-28T13:46:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Shadowed Sum, Reviewed",
+      "body": "In-Space Power confirms the shade charge is assigned by the billed house, not by the neighboring town's shadow or its weather history. The applicable tariff entries are Porchlight at 0.0042 credits/MJ sunward and 0.0114 shade, Corner Main at 0.0061 sunward and 0.0138 shade, and Underway flat at 0.0088 credits/MJ. First Light reads are not billed for the first 3 cycles. Billing follows the house.",
+      "tags": [
+        "rate-dispute",
+        "shade",
+        "tow-route-4"
+      ],
+      "caused_by": "ev-2999-11-277",
+      "spawned": [],
+      "chain_id": "chain-387",
+      "verified": true
     }
   ]
 }
