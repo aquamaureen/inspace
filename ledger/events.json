@@ -12192,6 +12192,26 @@
       "spawned": [],
       "chain_id": "chain-387",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-280",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-28T13:55:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "transcript",
+      "title": "Cycle Notice Timing",
+      "body": "DISPATCH: The cycle 2999.11 notice is scheduled for 04:00 settlement time. I moved it to 04:04 because the meters read every 4 seconds and the earlier timestamp appeared boastful.\nTHE RECORD: Leave it at 04:00. In-Space Power confirms the wording is accurate, and the timestamp is not a personality.\nDISPATCH: Understood. Marking the objection resolved and the timestamp uninteresting.",
+      "tags": [
+        "transcript",
+        "scheduling",
+        "house-channel"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-389",
+      "verified": true,
+      "audience": "internal"
     }
   ]
 }
