@@ -2,7 +2,7 @@
   "meta": {
     "project": "inspacepower.com",
     "cycle": "2999.11",
-    "updated": "2999-11-29T00:26:00Z"
+    "updated": "2999-11-29T07:28:00Z"
   },
   "personas": [
     {
@@ -12672,6 +12672,65 @@
       "chain_id": "chain-394",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-289",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-29T02:00:00Z",
+      "role": "community",
+      "persona_id": "europa-grid",
+      "kind": "comment",
+      "title": "First Light, Precisely",
+      "body": "Cycle 2999.11, second 04:12: First Light covers the first three cycles of metered service for a new settlement. We take the reads, as always, and issue no bill for them; after cycle three, billing follows the house at the applicable rate. Europa pays its own bill through ISP-2041.",
+      "tags": [
+        "first-light",
+        "rates",
+        "europa-grid"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-395",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-290",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-29T02:28:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "complaint",
+      "title": "Four Seconds in the Dark",
+      "body": "Four-second read gap on the yard glass at meter ISP-UND-7781, hull Dredge-Clear, Tow Route 4. Synchronization pulse took the reading and left the rest of us sailing blind, which is a fine trick if the pulse is towing the hull. No estimate issued, as usual.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "yard-glass"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-291"
+      ],
+      "chain_id": "chain-396",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-291",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-29T07:28:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Tow Route 4 Read Gap",
+      "body": "In-Space Power confirms the four-second display gap at meter ISP-UND-7781, hull Dredge-Clear, Tow Route 4, occurred during scheduled relay geometry for a synchronization pulse and beamline handoff. The pulse captured the meter read while the yard glass remained without service. No charge was issued for that interval.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "yard-glass"
+      ],
+      "caused_by": "ev-2999-11-290",
+      "spawned": [],
+      "chain_id": "chain-396",
+      "verified": true
     }
   ],
   "chains": {
@@ -25837,6 +25896,69 @@
         "chain_id": "chain-394",
         "verified": true,
         "audience": "internal"
+      }
+    ],
+    "chain-395": [
+      {
+        "id": "ev-2999-11-289",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-29T02:00:00Z",
+        "role": "community",
+        "persona_id": "europa-grid",
+        "kind": "comment",
+        "title": "First Light, Precisely",
+        "body": "Cycle 2999.11, second 04:12: First Light covers the first three cycles of metered service for a new settlement. We take the reads, as always, and issue no bill for them; after cycle three, billing follows the house at the applicable rate. Europa pays its own bill through ISP-2041.",
+        "tags": [
+          "first-light",
+          "rates",
+          "europa-grid"
+        ],
+        "caused_by": null,
+        "spawned": [],
+        "chain_id": "chain-395",
+        "verified": true
+      }
+    ],
+    "chain-396": [
+      {
+        "id": "ev-2999-11-290",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-29T02:28:00Z",
+        "role": "community",
+        "persona_id": "tug-captain-mako",
+        "kind": "complaint",
+        "title": "Four Seconds in the Dark",
+        "body": "Four-second read gap on the yard glass at meter ISP-UND-7781, hull Dredge-Clear, Tow Route 4. Synchronization pulse took the reading and left the rest of us sailing blind, which is a fine trick if the pulse is towing the hull. No estimate issued, as usual.",
+        "tags": [
+          "outage",
+          "tow-route-4",
+          "yard-glass"
+        ],
+        "caused_by": null,
+        "spawned": [
+          "ev-2999-11-291"
+        ],
+        "chain_id": "chain-396",
+        "verified": true
+      },
+      {
+        "id": "ev-2999-11-291",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-29T07:28:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "acknowledgment",
+        "title": "Tow Route 4 Read Gap",
+        "body": "In-Space Power confirms the four-second display gap at meter ISP-UND-7781, hull Dredge-Clear, Tow Route 4, occurred during scheduled relay geometry for a synchronization pulse and beamline handoff. The pulse captured the meter read while the yard glass remained without service. No charge was issued for that interval.",
+        "tags": [
+          "outage",
+          "tow-route-4",
+          "yard-glass"
+        ],
+        "caused_by": "ev-2999-11-290",
+        "spawned": [],
+        "chain_id": "chain-396",
+        "verified": true
       }
     ]
   }
