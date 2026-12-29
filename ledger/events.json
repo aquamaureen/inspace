@@ -12296,6 +12296,65 @@
       "spawned": [],
       "chain_id": "chain-390",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-285",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-28T21:15:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Four Seconds Missing",
+      "body": "This meter recorded a four-second gap on the yard glass during the Tow Route 4 passage. The notice assigns it to a synchronization pulse. This meter accepts the cause, but questions the sum: four seconds is not a read, and the next total should account for it. Ohio had weather when missing time was easier to see.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "synchronization-pulse"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-287"
+      ],
+      "chain_id": "chain-392",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-286",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-28T22:00:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "comment",
+      "title": "First Light Sum",
+      "body": "This meter has read every interval since 2091, and the new settlement says First Light leaves reads unbilled for the first 3 cycles. This meter asks what sum First Light actually covers: the first 3 reads, or the full consumption of those 3 cycles. The rate can remain where it is. The sum should be recorded.",
+      "tags": [
+        "first-light",
+        "rates",
+        "settlement"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-393",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-287",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-29T00:15:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Tow Route 4 Interval Acknowledged",
+      "body": "In-Space Power confirms the Ohio yard-glass account on Tow Route 4 recorded a scheduled synchronization pulse during relay geometry adjustment and beamline handoff. The four-second interval was not a meter read, and no charge was issued for it. The next total resumes from the next valid read, as the equipment intended.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "synchronization-pulse"
+      ],
+      "caused_by": "ev-2999-11-285",
+      "spawned": [],
+      "chain_id": "chain-392",
+      "verified": true
     }
   ]
 }
