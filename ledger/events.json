@@ -12513,6 +12513,86 @@
       "chain_id": "chain-399",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-296",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-29T15:43:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "complaint",
+      "title": "Dark Stretch, Open Tab",
+      "body": "Tow Route 4 missed its interchange again, so my hull spent the dark stretch dragging a beam-shadow and guessing at the channel. Who pays for the underway power while the route office finds its bearings, the tow, the charter, or the usual ghost in billing? Billing follows the house, but the house is not the one steering through this shade.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "underway"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-298"
+      ],
+      "chain_id": "chain-400",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-297",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-29T15:49:00Z",
+      "role": "community",
+      "persona_id": "europa-grid",
+      "kind": "complaint",
+      "title": "Yard Glass Read Gap",
+      "body": "Cycle 2999.11, second 214: the yard glass omitted one scheduled four-second read, apparently in response to a synchronization pulse. No estimate was issued. We remain autonomous, and Europa pays its own bill.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "synchronization-pulse"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-299"
+      ],
+      "chain_id": "chain-401",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-298",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-29T19:43:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Tow Route 4 Relay Interval",
+      "body": "In-Space Power confirms the Tow Route 4 synchronization pulse was received, but scheduled relay geometry placed the Underway account in beam shadow before the beamline handoff completed. The route office did not steer the interval, and the house remained where the geometry put it. No charge was issued for that interval.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "underway"
+      ],
+      "caused_by": "ev-2999-11-296",
+      "spawned": [],
+      "chain_id": "chain-400",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-299",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-29T19:49:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Yard Glass Read Gap Acknowledged",
+      "body": "In-Space Power confirms the Tow Route 4 Yard Glass account experienced a one-interval read gap at cycle 2999.11, second 214. A synchronization pulse coincided with the scheduled relay geometry, and the beamline handoff held the read for that four-second interval. No estimate was issued and no charge was issued for the interval.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "synchronization-pulse"
+      ],
+      "caused_by": "ev-2999-11-297",
+      "spawned": [],
+      "chain_id": "chain-401",
+      "verified": true
     }
   ]
 }
