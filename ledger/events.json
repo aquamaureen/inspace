@@ -12434,6 +12434,65 @@
       "spawned": [],
       "chain_id": "chain-396",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-292",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-29T09:09:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Stored Light, Sunward Sum",
+      "body": "This meter has recorded every read since 2091, including the years when Ohio had weather. This meter asks whether stored light counts as sunlight when the sum is assigned to the sunward rate. Billing follows the house, but the house would like the light classified correctly.",
+      "tags": [
+        "rate-dispute",
+        "stored-light",
+        "meter-112"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-294"
+      ],
+      "chain_id": "chain-397",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-293",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-29T09:15:00Z",
+      "role": "community",
+      "persona_id": "europa-grid",
+      "kind": "comment",
+      "title": "Belt Balance Remains Open",
+      "body": "Cycle 2999.11, second 1: We record that the Belt households' balance remains unpaid since 2087. Billing follows the house, including when the house is in the Belt. Europa pays its own bill through ISP-2041, so we recommend the Belt do likewise.",
+      "tags": [
+        "billing",
+        "belt",
+        "arrears"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-398",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-294",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-29T14:09:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Stored Light, Shade Rate",
+      "body": "In-Space Power confirms stored light is sunlight retained, but it is billed as shade for tariff purposes, because billing follows the house. Porchlight is 0.0042 credits/MJ sunward and 0.0114 credits/MJ shade, Corner Main is 0.0061 credits/MJ sunward and 0.0138 credits/MJ shade, and Underway is 0.0088 credits/MJ flat. First Light reads are not billed for the first 3 cycles, after which the applicable rate resumes. The classification is correct, which is the least dramatic outcome available.",
+      "tags": [
+        "rate-dispute",
+        "stored-light",
+        "meter-112"
+      ],
+      "caused_by": "ev-2999-11-292",
+      "spawned": [],
+      "chain_id": "chain-397",
+      "verified": true
     }
   ]
 }
