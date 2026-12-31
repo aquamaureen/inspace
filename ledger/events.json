@@ -12593,6 +12593,65 @@
       "spawned": [],
       "chain_id": "chain-401",
       "verified": true
+    },
+    {
+      "id": "ev-2999-11-300",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-29T21:38:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "complaint",
+      "title": "Four Seconds Missing from the Yard Glass",
+      "body": "The yard glass in the Sheb lost one four-second read to what is being called a synchronization pulse. I am calling it a pause with a better hat until somebody explains whether the meter read or the notice got there first, since official notices already arrive late enough without taking a scenic route through space. Townsfolk should not be billed for the gap, and the water tower, which made it this far, remains easier to trust than central billing.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "meter-read"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-302"
+      ],
+      "chain_id": "chain-402",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-301",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-29T22:06:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "comment",
+      "title": "First Light, Third Read",
+      "body": "This meter notes that the First Light settlement is approaching its third and final free cycle. Reads continue every 4 seconds, as they have since this meter was installed in Ohio, when Ohio had weather. This meter questions the sum only: after the free cycles, will the statement follow the house through ISP-2041?",
+      "tags": [
+        "first-light",
+        "rates",
+        "meter-112"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-403",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-302",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-30T02:38:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Sheb Yard Glass Read Acknowledgment",
+      "body": "In-Space Power confirms the Sheb yard glass account missed one four-second read during a synchronization pulse, caused by scheduled relay geometry at a beamline handoff. The read state was recorded after the handoff, and the notice followed it. No charge was issued for the interval.",
+      "tags": [
+        "outage",
+        "tow-route-4",
+        "meter-read"
+      ],
+      "caused_by": "ev-2999-11-300",
+      "spawned": [],
+      "chain_id": "chain-402",
+      "verified": true
     }
   ]
 }
