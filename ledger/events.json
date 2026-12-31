@@ -12672,6 +12672,65 @@
       "chain_id": "chain-404",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-11-304",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-30T04:28:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Underway Haulage in Shadow",
+      "body": "This meter was docked in someone else's shadow and billed haulage at the Underway rate. The rate is recorded at 0.0088 credits/MJ, and this meter does not question it. This meter questions the sum when the tug did not move this meter, although Ohio once had weather and called that a pause.",
+      "tags": [
+        "rate-dispute",
+        "tug",
+        "underway"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-306"
+      ],
+      "chain_id": "chain-405",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-305",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-30T04:48:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "comment",
+      "title": "Flywheel Audit Aboard",
+      "body": "The Ceres regulator is auditing the mass-battery flywheel depots. Fine by me, if they can do it without parking another inspection hull in my beam-shadow. Stored light keeps the tow moving, and the route has no use for a depot that only works on paper.",
+      "tags": [
+        "regulator",
+        "stored-light",
+        "tow-route"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-406",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-306",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-30T09:28:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Underway Rate Acknowledged",
+      "body": "In-Space Power confirms the Underway tariff applies to tug-borne meters at 0.0088 credits/MJ, flat, whether the tug is moving or paused in another structure's shadow. Porchlight is 0.0042 credits/MJ sunward and 0.0114 in shade; Corner Main is 0.0061 sunward and 0.0138 in shade; First Light is read, not billed, for the first 3 cycles. Billing follows the house, so a stationary house on an Underway meter remains Underway, as Ohio's former weather may attest.",
+      "tags": [
+        "rate-dispute",
+        "underway",
+        "tariffs"
+      ],
+      "caused_by": "ev-2999-11-304",
+      "spawned": [],
+      "chain_id": "chain-405",
+      "verified": true
     }
   ]
 }
