@@ -2,7 +2,7 @@
   "meta": {
     "project": "inspacepower.com",
     "cycle": "2999.11",
-    "updated": "2999-11-30T09:28:00Z"
+    "updated": "2999-11-30T16:45:00Z"
   },
   "personas": [
     {
@@ -13027,6 +13027,65 @@
       "caused_by": "ev-2999-11-304",
       "spawned": [],
       "chain_id": "chain-405",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-307",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-30T10:58:00Z",
+      "role": "community",
+      "persona_id": "europa-grid",
+      "kind": "complaint",
+      "title": "Shadowed Town, Shared Rate",
+      "body": "Cycle 2999.11, second 18,214: Tow Route 4 has placed one town in the shadow of another town, and the shade rate has applied to both houses as if geometry were a shared utility. Billing follows the house, but the obstruction does not belong to the house receiving the higher charge. We request a route-aware review from Joint Settlement Authority Ceres. Europa pays its own bill through ISP-2041 and prefers not to subsidize municipal eclipses.",
+      "tags": [
+        "rate-dispute",
+        "shade",
+        "tow-route-4"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-407",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-308",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-30T11:45:00Z",
+      "role": "community",
+      "persona_id": "halverson-green",
+      "kind": "complaint",
+      "title": "The Porch Light and the Pulse",
+      "body": "I saw the porch light burning through the synchronization pulse, which is a poor use of a perfectly good read, though I distrust automatic reads and keep the paper statement where I can inspect it. The cornfield that is now a hydroponic bay never needed a pulse to tell us when morning came, and billing follows the house whether the house is paying attention or not.",
+      "tags": [
+        "billing",
+        "sync",
+        "porchlight"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-11-309"
+      ],
+      "chain_id": "chain-408",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-11-309",
+      "cycle": "2999.11",
+      "timestamp": "2999-11-30T16:45:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Porchlight Billing Clarification",
+      "body": "In-Space Power confirms: Billing follows the house. The Porchlight account is billed for delivered energy at 0.0042 credits/MJ sunward or 0.0114 credits/MJ shade. Synchronization reads and paper statements are not billed.",
+      "tags": [
+        "billing",
+        "sync",
+        "porchlight"
+      ],
+      "caused_by": "ev-2999-11-308",
+      "spawned": [],
+      "chain_id": "chain-408",
       "verified": true
     }
   ],
@@ -26572,6 +26631,69 @@
         "caused_by": null,
         "spawned": [],
         "chain_id": "chain-406",
+        "verified": true
+      }
+    ],
+    "chain-407": [
+      {
+        "id": "ev-2999-11-307",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-30T10:58:00Z",
+        "role": "community",
+        "persona_id": "europa-grid",
+        "kind": "complaint",
+        "title": "Shadowed Town, Shared Rate",
+        "body": "Cycle 2999.11, second 18,214: Tow Route 4 has placed one town in the shadow of another town, and the shade rate has applied to both houses as if geometry were a shared utility. Billing follows the house, but the obstruction does not belong to the house receiving the higher charge. We request a route-aware review from Joint Settlement Authority Ceres. Europa pays its own bill through ISP-2041 and prefers not to subsidize municipal eclipses.",
+        "tags": [
+          "rate-dispute",
+          "shade",
+          "tow-route-4"
+        ],
+        "caused_by": null,
+        "spawned": [],
+        "chain_id": "chain-407",
+        "verified": true
+      }
+    ],
+    "chain-408": [
+      {
+        "id": "ev-2999-11-308",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-30T11:45:00Z",
+        "role": "community",
+        "persona_id": "halverson-green",
+        "kind": "complaint",
+        "title": "The Porch Light and the Pulse",
+        "body": "I saw the porch light burning through the synchronization pulse, which is a poor use of a perfectly good read, though I distrust automatic reads and keep the paper statement where I can inspect it. The cornfield that is now a hydroponic bay never needed a pulse to tell us when morning came, and billing follows the house whether the house is paying attention or not.",
+        "tags": [
+          "billing",
+          "sync",
+          "porchlight"
+        ],
+        "caused_by": null,
+        "spawned": [
+          "ev-2999-11-309"
+        ],
+        "chain_id": "chain-408",
+        "verified": true
+      },
+      {
+        "id": "ev-2999-11-309",
+        "cycle": "2999.11",
+        "timestamp": "2999-11-30T16:45:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "acknowledgment",
+        "title": "Porchlight Billing Clarification",
+        "body": "In-Space Power confirms: Billing follows the house. The Porchlight account is billed for delivered energy at 0.0042 credits/MJ sunward or 0.0114 credits/MJ shade. Synchronization reads and paper statements are not billed.",
+        "tags": [
+          "billing",
+          "sync",
+          "porchlight"
+        ],
+        "caused_by": "ev-2999-11-308",
+        "spawned": [],
+        "chain_id": "chain-408",
         "verified": true
       }
     ]
