@@ -1247,3 +1247,31 @@ To https://github.com/aquamaureen/inspace.git
   [!] draft rejected (claims Europa is behind on payments), retrying once
   [!] draft rejected again (claims Europa is behind on payments), dropping event
 Built /home/teamops/projects/inspacepower/output with 640 events, 7 personas.
+[main 17be272] cycle 2999.12: 4 community, 3 staff; chains chain-410..chain-413
+ 5 files changed, 450 insertions(+), 5 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   95d349d..17be272  main -> main
+== cycle turn 2999.12 ==
+ opening statement...
+  + ev-2999-12-001 [statement] ops-central: Cycle 2999.12 Opens
+ community noise (europa-grid, comment)...
+  + ev-2999-12-002 [comment] europa-grid: Mix Accounting
+ community noise (tug-captain-mako, complaint)...
+  + ev-2999-12-003 [complaint] tug-captain-mako: Water Tower, Metered Hull?
+ community noise (meter-112, complaint)...
+  + ev-2999-12-004 [complaint] meter-112: Shadowed haulage
+ statement ripple...
+  + ev-2999-12-005 [comment] halverson-green: Paper copy
+ spawn rule rate-dispute-europa -> canon-editor footnote...
+ spawn rule billing-answer -> ops-central acknowledgment...
+  + ev-2999-12-006 [acknowledgment] ops-central: Water Tower Account Clarification
+ spawn rule rate-dispute-answer -> ops-central acknowledgment...
+  + ev-2999-12-007 [acknowledgment] ops-central: Shadowed haulage clarified
+ 7 events: 4 community, 3 staff; chains chain-410..chain-413
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.12
+ committed and pushed
+ kiosk synced
+[catchup] service: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2027-01-01T12:23:01Z
+Built /home/teamops/projects/inspacepower/output with 643 events, 7 personas.

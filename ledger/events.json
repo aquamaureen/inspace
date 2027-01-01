@@ -12950,6 +12950,65 @@
       "spawned": [],
       "chain_id": "chain-413",
       "verified": true
+    },
+    {
+      "id": "ev-2999-12-008",
+      "cycle": "2999.12",
+      "timestamp": "2999-12-10T17:43:00Z",
+      "role": "community",
+      "persona_id": "new-sheboygan-clerk",
+      "kind": "comment",
+      "title": "Active Meter Count",
+      "body": "The Sheb is included in In-Space Power's 214,116,882 active meters, each read every 4 seconds, which is a lot of counting for a system that never estimates. I would like to know whether that number ever goes down, or whether meters simply become permanent residents once attached to a house. If the answer is in the official notices, it will likely arrive after the question, owing to the usual lag.",
+      "tags": [
+        "meters",
+        "comment",
+        "new-sheboygan"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-414",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-12-009",
+      "cycle": "2999.12",
+      "timestamp": "2999-12-10T18:29:00Z",
+      "role": "community",
+      "persona_id": "halverson-green",
+      "kind": "complaint",
+      "title": "Shade Rate Under Another Town",
+      "body": "I am writing about the Porchlight shade rate of 0.0114 credits per MJ, because our town is sitting in the shadow of the town ahead of us and is therefore charged more for being where the tow has put us. I do not trust an automatic read to explain why the cornfield that is now a hydroponic bay should cost nearly three times as much after New Sheboygan blocks the light, so I have enclosed the paper statement from meter ISP-TR4-HG-044, which at least stays where I put it. Billing may follow the house, but the shadow follows the town.",
+      "tags": [
+        "rate-dispute",
+        "shade",
+        "tow-route-4"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-12-010"
+      ],
+      "chain_id": "chain-415",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-12-010",
+      "cycle": "2999.12",
+      "timestamp": "2999-12-10T20:29:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Shade Rate Under Another Town",
+      "body": "In-Space Power confirms meter ISP-TR4-HG-044 is billed at the Porchlight shade rate of 0.0114 credits/MJ; the Porchlight sunward rate is 0.0042 credits/MJ. Corner Main is 0.0061 sunward and 0.0138 shade, Underway is flat at 0.0088, and First Light reads are not billed for the first 3 cycles. Billing follows the house, so the town's position changes its illumination condition, not its tariff assignment.",
+      "tags": [
+        "rate-dispute",
+        "shade",
+        "tow-route-4"
+      ],
+      "caused_by": "ev-2999-12-009",
+      "spawned": [],
+      "chain_id": "chain-415",
+      "verified": true
     }
   ]
 }
