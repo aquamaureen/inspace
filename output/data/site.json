@@ -1,8 +1,8 @@
 {
   "meta": {
     "project": "inspacepower.com",
-    "cycle": "2999.11",
-    "updated": "2999-11-30T17:24:00Z"
+    "cycle": "2999.12",
+    "updated": "2999-12-10T16:00:00Z"
   },
   "personas": [
     {
@@ -13107,6 +13107,146 @@
       "chain_id": "chain-409",
       "verified": true,
       "audience": "internal"
+    },
+    {
+      "id": "ev-2999-12-001",
+      "cycle": "2999.12",
+      "timestamp": "2999-12-01T06:00:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "statement",
+      "title": "Cycle 2999.12 Opens",
+      "body": "In-Space Power confirms statement cycle 2999.12 is open. The utility is reading 214,116,882 active meters every 4 seconds. Billing follows the house.",
+      "tags": [
+        "statement",
+        "cycle",
+        "active-meters"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-12-005"
+      ],
+      "chain_id": "chain-410",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-12-005",
+      "cycle": "2999.12",
+      "timestamp": "2999-12-01T13:00:00Z",
+      "role": "community",
+      "persona_id": "halverson-green",
+      "kind": "comment",
+      "title": "Paper copy",
+      "body": "Statement cycle 2999.12 is open, and I have written that down beside the paper statement, since automatic reads are very good at arriving every four seconds and less good at explaining themselves. The old cornfield became a hydroponic bay before my knees did, and the house has followed us all this way, as the billing people say. I will check the sum by hand when it comes, because billing follows the house, but a house can still remember what it used to use.",
+      "tags": [
+        "cycle",
+        "tow-route-4",
+        "hydroponics",
+        "paper-statements"
+      ],
+      "caused_by": "ev-2999-12-001",
+      "spawned": [],
+      "chain_id": "chain-410",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-12-002",
+      "cycle": "2999.12",
+      "timestamp": "2999-12-04T08:00:00Z",
+      "role": "community",
+      "persona_id": "europa-grid",
+      "kind": "comment",
+      "title": "Mix Accounting",
+      "body": "Cycle 2999.12, second 0: our 214,116,882 active meters record Europa's share without ceremonial rounding. The Beam carried 46% of the generation mix, Fusion 31%, Moontide 14%, and Stored light 9%. We paid our own bill through ISP-2041, as Europa has done since 2093; billing follows the house.",
+      "tags": [
+        "rates",
+        "europa",
+        "mix"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-411",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-12-003",
+      "cycle": "2999.12",
+      "timestamp": "2999-12-06T17:00:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "complaint",
+      "title": "Water Tower, Metered Hull?",
+      "body": "Is a town's water tower a structure for billing, or just a big tank casting beam-shadow over my tow? Route says Corner Main, own meter, 0.0061 credits/MJ sunward and 0.0138 in shade. Bill the structure, not the water in it, and keep the paperwork out of my wake.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "beam-shadow"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-12-006"
+      ],
+      "chain_id": "chain-412",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-12-006",
+      "cycle": "2999.12",
+      "timestamp": "2999-12-06T21:00:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Water Tower Account Clarification",
+      "body": "In-Space Power confirms: Billing follows the house. The water tower is billed as its own metered structure under the Corner Main account on Tow Route 4, at 0.0061 credits/MJ sunward and 0.0138 credits/MJ in beam-shadow. In-Space Power bills the tower's measured energy consumption, not the water volume inside it, and the paperwork remains attached to the account.",
+      "tags": [
+        "billing",
+        "tow-route-4",
+        "beam-shadow"
+      ],
+      "caused_by": "ev-2999-12-003",
+      "spawned": [],
+      "chain_id": "chain-412",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-12-004",
+      "cycle": "2999.12",
+      "timestamp": "2999-12-10T15:00:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Shadowed haulage",
+      "body": "This meter has been docked in another account's shadow while haulage continues on the Underway rate. This meter does not question the rate, which is flat, but it questions the sum for motion performed while this meter was not moving. Ohio once had weather, and shade was less expensive to explain.",
+      "tags": [
+        "rate-dispute",
+        "tug",
+        "underway"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-12-007"
+      ],
+      "chain_id": "chain-413",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-12-007",
+      "cycle": "2999.12",
+      "timestamp": "2999-12-10T16:00:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Shadowed haulage clarified",
+      "body": "In-Space Power confirms the meter was billed correctly: Underway is 0.0088 credits/MJ flat, and applies while the house is in haulage, whether the house is moving or merely being moved. Porchlight is 0.0042 sunward and 0.0114 shade credits/MJ; Corner Main is 0.0061 sunward and 0.0138 shade credits/MJ; Underway is 0.0088 credits/MJ flat; First Light reads are not billed for the first 3 cycles. Billing follows the house, so shade changes the applicable Porchlight or Corner Main rate, but it does not convert an Underway haul into a motion-only charge.",
+      "tags": [
+        "rate-dispute",
+        "tug",
+        "underway"
+      ],
+      "caused_by": "ev-2999-12-004",
+      "spawned": [],
+      "chain_id": "chain-413",
+      "verified": true
     }
   ],
   "chains": {
@@ -26737,6 +26877,154 @@
         "chain_id": "chain-409",
         "verified": true,
         "audience": "internal"
+      }
+    ],
+    "chain-410": [
+      {
+        "id": "ev-2999-12-001",
+        "cycle": "2999.12",
+        "timestamp": "2999-12-01T06:00:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "statement",
+        "title": "Cycle 2999.12 Opens",
+        "body": "In-Space Power confirms statement cycle 2999.12 is open. The utility is reading 214,116,882 active meters every 4 seconds. Billing follows the house.",
+        "tags": [
+          "statement",
+          "cycle",
+          "active-meters"
+        ],
+        "caused_by": null,
+        "spawned": [
+          "ev-2999-12-005"
+        ],
+        "chain_id": "chain-410",
+        "verified": true
+      },
+      {
+        "id": "ev-2999-12-005",
+        "cycle": "2999.12",
+        "timestamp": "2999-12-01T13:00:00Z",
+        "role": "community",
+        "persona_id": "halverson-green",
+        "kind": "comment",
+        "title": "Paper copy",
+        "body": "Statement cycle 2999.12 is open, and I have written that down beside the paper statement, since automatic reads are very good at arriving every four seconds and less good at explaining themselves. The old cornfield became a hydroponic bay before my knees did, and the house has followed us all this way, as the billing people say. I will check the sum by hand when it comes, because billing follows the house, but a house can still remember what it used to use.",
+        "tags": [
+          "cycle",
+          "tow-route-4",
+          "hydroponics",
+          "paper-statements"
+        ],
+        "caused_by": "ev-2999-12-001",
+        "spawned": [],
+        "chain_id": "chain-410",
+        "verified": true
+      }
+    ],
+    "chain-411": [
+      {
+        "id": "ev-2999-12-002",
+        "cycle": "2999.12",
+        "timestamp": "2999-12-04T08:00:00Z",
+        "role": "community",
+        "persona_id": "europa-grid",
+        "kind": "comment",
+        "title": "Mix Accounting",
+        "body": "Cycle 2999.12, second 0: our 214,116,882 active meters record Europa's share without ceremonial rounding. The Beam carried 46% of the generation mix, Fusion 31%, Moontide 14%, and Stored light 9%. We paid our own bill through ISP-2041, as Europa has done since 2093; billing follows the house.",
+        "tags": [
+          "rates",
+          "europa",
+          "mix"
+        ],
+        "caused_by": null,
+        "spawned": [],
+        "chain_id": "chain-411",
+        "verified": true
+      }
+    ],
+    "chain-412": [
+      {
+        "id": "ev-2999-12-003",
+        "cycle": "2999.12",
+        "timestamp": "2999-12-06T17:00:00Z",
+        "role": "community",
+        "persona_id": "tug-captain-mako",
+        "kind": "complaint",
+        "title": "Water Tower, Metered Hull?",
+        "body": "Is a town's water tower a structure for billing, or just a big tank casting beam-shadow over my tow? Route says Corner Main, own meter, 0.0061 credits/MJ sunward and 0.0138 in shade. Bill the structure, not the water in it, and keep the paperwork out of my wake.",
+        "tags": [
+          "billing",
+          "tow-route-4",
+          "beam-shadow"
+        ],
+        "caused_by": null,
+        "spawned": [
+          "ev-2999-12-006"
+        ],
+        "chain_id": "chain-412",
+        "verified": true
+      },
+      {
+        "id": "ev-2999-12-006",
+        "cycle": "2999.12",
+        "timestamp": "2999-12-06T21:00:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "acknowledgment",
+        "title": "Water Tower Account Clarification",
+        "body": "In-Space Power confirms: Billing follows the house. The water tower is billed as its own metered structure under the Corner Main account on Tow Route 4, at 0.0061 credits/MJ sunward and 0.0138 credits/MJ in beam-shadow. In-Space Power bills the tower's measured energy consumption, not the water volume inside it, and the paperwork remains attached to the account.",
+        "tags": [
+          "billing",
+          "tow-route-4",
+          "beam-shadow"
+        ],
+        "caused_by": "ev-2999-12-003",
+        "spawned": [],
+        "chain_id": "chain-412",
+        "verified": true
+      }
+    ],
+    "chain-413": [
+      {
+        "id": "ev-2999-12-004",
+        "cycle": "2999.12",
+        "timestamp": "2999-12-10T15:00:00Z",
+        "role": "community",
+        "persona_id": "meter-112",
+        "kind": "complaint",
+        "title": "Shadowed haulage",
+        "body": "This meter has been docked in another account's shadow while haulage continues on the Underway rate. This meter does not question the rate, which is flat, but it questions the sum for motion performed while this meter was not moving. Ohio once had weather, and shade was less expensive to explain.",
+        "tags": [
+          "rate-dispute",
+          "tug",
+          "underway"
+        ],
+        "caused_by": null,
+        "spawned": [
+          "ev-2999-12-007"
+        ],
+        "chain_id": "chain-413",
+        "verified": true
+      },
+      {
+        "id": "ev-2999-12-007",
+        "cycle": "2999.12",
+        "timestamp": "2999-12-10T16:00:00Z",
+        "role": "staff",
+        "persona_id": "ops-central",
+        "kind": "acknowledgment",
+        "title": "Shadowed haulage clarified",
+        "body": "In-Space Power confirms the meter was billed correctly: Underway is 0.0088 credits/MJ flat, and applies while the house is in haulage, whether the house is moving or merely being moved. Porchlight is 0.0042 sunward and 0.0114 shade credits/MJ; Corner Main is 0.0061 sunward and 0.0138 shade credits/MJ; Underway is 0.0088 credits/MJ flat; First Light reads are not billed for the first 3 cycles. Billing follows the house, so shade changes the applicable Porchlight or Corner Main rate, but it does not convert an Underway haul into a motion-only charge.",
+        "tags": [
+          "rate-dispute",
+          "tug",
+          "underway"
+        ],
+        "caused_by": "ev-2999-12-004",
+        "spawned": [],
+        "chain_id": "chain-413",
+        "verified": true
       }
     ]
   }
