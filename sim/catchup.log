@@ -1210,3 +1210,23 @@ To https://github.com/aquamaureen/inspace.git
   [!] draft rejected (claims Europa is behind on payments), retrying once
   [!] draft rejected again (claims Europa is behind on payments), dropping event
 Built /home/teamops/projects/inspacepower/output with 632 events, 7 personas.
+[main 10dbfd2] 2999.11 service: 2 community, 1 staff; chains chain-407..chain-408
+ 5 files changed, 205 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   3776b72..10dbfd2  main -> main
+== service pass 2999.11 ==
+ community noise (europa-grid, complaint)...
+  + ev-2999-11-307 [complaint] europa-grid: Shadowed Town, Shared Rate
+ community noise (halverson-green, complaint)...
+  + ev-2999-11-308 [complaint] halverson-green: The Porch Light and the Pulse
+ spawn rule rate-dispute-europa -> canon-editor footnote...
+ spawn rule billing-answer -> ops-central acknowledgment...
+  + ev-2999-11-309 [acknowledgment] ops-central: Porchlight Billing Clarification
+ 3 events: 2 community, 1 staff; chains chain-407..chain-408
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.11
+ committed and pushed
+ kiosk synced
+[catchup] internal: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2027-01-01T05:41:01Z
+Built /home/teamops/projects/inspacepower/output with 633 events, 7 personas.
