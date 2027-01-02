@@ -1294,3 +1294,22 @@ To https://github.com/aquamaureen/inspace.git
 [catchup] service: 0 catch-up pass(es), 1 total
 [catchup] pass 1/1 at 2027-01-02T00:23:01Z
 Built /home/teamops/projects/inspacepower/output with 646 events, 7 personas.
+[main 0c78166] 2999.12 service: 2 community, 1 staff; chains chain-416..chain-416
+ 5 files changed, 203 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   9dc6467..0c78166  main -> main
+== service pass 2999.12 ==
+ community noise (meter-112, complaint)...
+  + ev-2999-12-011 [complaint] meter-112: Relay Geometry, Same Read
+ community noise (tug-captain-mako, comment)...
+  + ev-2999-12-012 [comment] tug-captain-mako: First Light, Plainly
+ spawn rule outage-ack -> ops-central acknowledgment...
+  + ev-2999-12-013 [acknowledgment] ops-central: Relay Geometry Acknowledged
+ 3 events: 2 community, 1 staff; chains chain-416..chain-416
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.12
+ committed and pushed
+ kiosk synced
+[catchup] internal: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2027-01-02T05:41:01Z
+Built /home/teamops/projects/inspacepower/output with 647 events, 7 personas.
