@@ -1275,3 +1275,22 @@ To https://github.com/aquamaureen/inspace.git
 [catchup] service: 0 catch-up pass(es), 1 total
 [catchup] pass 1/1 at 2027-01-01T12:23:01Z
 Built /home/teamops/projects/inspacepower/output with 643 events, 7 personas.
+[main 9dc6467] 2999.12 service: 2 community, 1 staff; chains chain-414..chain-415
+ 5 files changed, 212 insertions(+), 3 deletions(-)
+To https://github.com/aquamaureen/inspace.git
+   17be272..9dc6467  main -> main
+== service pass 2999.12 ==
+ community noise (new-sheboygan-clerk, comment)...
+  + ev-2999-12-008 [comment] new-sheboygan-clerk: Active Meter Count
+ community noise (halverson-green, complaint)...
+  + ev-2999-12-009 [complaint] halverson-green: Shade Rate Under Another Town
+ spawn rule rate-dispute-answer -> ops-central acknowledgment...
+  + ev-2999-12-010 [acknowledgment] ops-central: Shade Rate Under Another Town
+ 3 events: 2 community, 1 staff; chains chain-414..chain-415
+ site rebuilt
+ deployed and verified: https://inspacepower.com/data/site.json shows cycle 2999.12
+ committed and pushed
+ kiosk synced
+[catchup] service: 0 catch-up pass(es), 1 total
+[catchup] pass 1/1 at 2027-01-02T00:23:01Z
+Built /home/teamops/projects/inspacepower/output with 646 events, 7 personas.

@@ -13009,6 +13009,65 @@
       "spawned": [],
       "chain_id": "chain-415",
       "verified": true
+    },
+    {
+      "id": "ev-2999-12-011",
+      "cycle": "2999.12",
+      "timestamp": "2999-12-10T21:42:00Z",
+      "role": "community",
+      "persona_id": "meter-112",
+      "kind": "complaint",
+      "title": "Relay Geometry, Same Read",
+      "body": "The Beam cuts out during relay geometry, while this meter continues reading every four seconds as instructed. This meter has recorded since 2091, including years when Ohio had weather, and finds the arrangement exact but unhelpful. Is the sum intended to include power absent from the house?",
+      "tags": [
+        "outage",
+        "beam",
+        "relay-geometry"
+      ],
+      "caused_by": null,
+      "spawned": [
+        "ev-2999-12-013"
+      ],
+      "chain_id": "chain-416",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-12-012",
+      "cycle": "2999.12",
+      "timestamp": "2999-12-10T22:21:00Z",
+      "role": "community",
+      "persona_id": "tug-captain-mako",
+      "kind": "comment",
+      "title": "First Light, Plainly",
+      "body": "New settlement wants to know what First Light actually covers. The tariff says the meter is read, not billed, for the first 3 cycles. That sounds like three cycles, not three hulls, three houses, or however long the town sits in my beam-shadow. Put it in plain sight before somebody submits a shack as a settlement.",
+      "tags": [
+        "first-light",
+        "rates",
+        "settlements"
+      ],
+      "caused_by": null,
+      "spawned": [],
+      "chain_id": "chain-417",
+      "verified": true
+    },
+    {
+      "id": "ev-2999-12-013",
+      "cycle": "2999.12",
+      "timestamp": "2999-12-10T23:42:00Z",
+      "role": "staff",
+      "persona_id": "ops-central",
+      "kind": "acknowledgment",
+      "title": "Relay Geometry Acknowledged",
+      "body": "In-Space Power confirms the report from the Ohio meter account: at the stated interval, a synchronization pulse marked scheduled relay geometry, and the beamline handoff temporarily left The Beam absent from the house while the meter continued its required four-second reads. No charge was issued for the interval; the arrangement was exact, and therefore unhelpful in the customary manner.",
+      "tags": [
+        "outage",
+        "beam",
+        "relay-geometry"
+      ],
+      "caused_by": "ev-2999-12-011",
+      "spawned": [],
+      "chain_id": "chain-416",
+      "verified": true
     }
   ]
 }
